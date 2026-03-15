@@ -1,0 +1,75 @@
+2025-09-27 19:25:45,168 - __main__ - ERROR - DeepSeek training failed: name 'logger' is not defined
+2025-09-27 19:26:46,328 - configs.hardware_config - INFO - Hardware Config: 80 CPUs, 1 GPUs, Ray: 40 CPUs, 1 GPUs
+2025-09-27 19:26:46,329 - configs.training_config - INFO - Training configuration initialized
+2025-09-27 19:26:46,329 - src.integrations.deepseek_integration - INFO - DeepSeek integration initialized with model: deepseek-r1:32b
+2025-09-27 19:26:46,329 - src.utils.monitoring - INFO - SystemMonitor initialized
+2025-09-27 19:26:46,329 - __main__ - INFO - DeepSeek Enhanced Trainer initialized
+2025-09-27 19:26:46,329 - __main__ - INFO - Setting up models with DeepSeek integration...
+2025-09-27 19:26:46,329 - __main__ - ERROR - DeepSeek training failed: TopicManager.__init__() got an unexpected keyword argument 'num_topics'
+2025-09-27 19:28:18,393 - configs.hardware_config - INFO - Hardware Config: 80 CPUs, 1 GPUs, Ray: 40 CPUs, 1 GPUs
+2025-09-27 19:28:18,393 - configs.training_config - INFO - Training configuration initialized
+2025-09-27 19:28:18,394 - src.integrations.deepseek_integration - INFO - DeepSeek integration initialized with model: deepseek-r1:32b
+2025-09-27 19:28:18,394 - src.utils.monitoring - INFO - SystemMonitor initialized
+2025-09-27 19:28:18,394 - __main__ - INFO - DeepSeek Enhanced Trainer initialized
+2025-09-27 19:28:18,394 - __main__ - INFO - Setting up models with DeepSeek integration...
+2025-09-27 19:28:20,401 - src.environment.topic_manager - INFO - Initialized TopicManager with 100 philosophical topics
+2025-09-27 19:28:35,403 - src.models.advanced_encoder - INFO - Advanced Transcendent Encoder initialized with 16 layers, 16 heads, 8192 FF dim
+2025-09-27 19:28:35,846 - __main__ - ERROR - DeepSeek training failed: CUDA out of memory. Tried to allocate 16.00 MiB. GPU 0 has a total capacity of 23.57 GiB of which 44.00 MiB is free. Process 374504 has 19.76 GiB memory in use. Including non-PyTorch memory, this process has 2.31 GiB memory in use. Of the allocated memory 2.02 GiB is allocated by PyTorch, and 804.00 KiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2025-09-27 19:32:18,424 - configs.hardware_config - INFO - Hardware Config: 80 CPUs, 1 GPUs, Ray: 40 CPUs, 1 GPUs
+2025-09-27 19:32:18,424 - configs.training_config - INFO - Training configuration initialized
+2025-09-27 19:32:18,424 - src.integrations.deepseek_integration - INFO - DeepSeek integration initialized with model: deepseek-r1:32b
+2025-09-27 19:32:18,424 - src.utils.monitoring - INFO - SystemMonitor initialized
+2025-09-27 19:32:18,424 - __main__ - INFO - DeepSeek Enhanced Trainer initialized
+2025-09-27 19:32:18,424 - __main__ - INFO - Setting up models with DeepSeek integration...
+2025-09-27 19:32:20,414 - src.environment.topic_manager - INFO - Initialized TopicManager with 100 philosophical topics
+2025-09-27 19:32:36,224 - src.models.advanced_encoder - INFO - Advanced Transcendent Encoder initialized with 16 layers, 16 heads, 8192 FF dim
+2025-09-27 19:32:52,401 - src.models.advanced_encoder - INFO - Advanced Transcendent Decoder initialized with 16 layers, 16 heads, 8192 FF dim
+2025-09-27 19:32:54,647 - __main__ - INFO - Models setup completed with 10 DeepSeek-enhanced agents
+2025-09-27 19:32:54,647 - __main__ - INFO - Starting DeepSeek-guided training for 30 epochs...
+2025-09-27 19:32:54,648 - __main__ - WARNING - Error evaluating topic 73: 'TopicManager' object has no attribute 'get_concept_embedding'
+2025-09-27 19:32:54,648 - __main__ - WARNING - Error evaluating topic 36: 'TopicManager' object has no attribute 'get_concept_embedding'
+2025-09-27 19:32:54,649 - __main__ - WARNING - Error evaluating topic 46: 'TopicManager' object has no attribute 'get_concept_embedding'
+2025-09-27 19:32:54,649 - __main__ - WARNING - Error evaluating topic 55: 'TopicManager' object has no attribute 'get_concept_embedding'
+2025-09-27 19:32:54,649 - __main__ - WARNING - Error evaluating topic 85: 'TopicManager' object has no attribute 'get_concept_embedding'
+2025-09-27 19:32:54,651 - __main__ - ERROR - DeepSeek training failed: 'TopicManager' object has no attribute 'get_concept_embedding'
+2025-09-27 19:33:34,988 - configs.hardware_config - INFO - Hardware Config: 80 CPUs, 1 GPUs, Ray: 40 CPUs, 1 GPUs
+2025-09-27 19:33:34,988 - configs.training_config - INFO - Training configuration initialized
+2025-09-27 19:33:34,988 - src.integrations.deepseek_integration - INFO - DeepSeek integration initialized with model: deepseek-r1:32b
+2025-09-27 19:33:34,988 - src.utils.monitoring - INFO - SystemMonitor initialized
+2025-09-27 19:33:34,989 - __main__ - INFO - DeepSeek Enhanced Trainer initialized
+2025-09-27 19:33:34,989 - __main__ - INFO - Setting up models with DeepSeek integration...
+2025-09-27 19:33:35,324 - __main__ - ERROR - DeepSeek training failed: 'NoneType' object has no attribute 'unsqueeze'
+2025-09-27 19:34:21,132 - configs.hardware_config - INFO - Hardware Config: 80 CPUs, 1 GPUs, Ray: 40 CPUs, 1 GPUs
+2025-09-27 19:34:21,132 - configs.training_config - INFO - Training configuration initialized
+2025-09-27 19:34:21,132 - src.integrations.deepseek_integration - INFO - DeepSeek integration initialized with model: deepseek-r1:32b
+2025-09-27 19:34:21,132 - src.utils.monitoring - INFO - SystemMonitor initialized
+2025-09-27 19:34:21,133 - __main__ - INFO - DeepSeek Enhanced Trainer initialized
+2025-09-27 19:34:21,133 - __main__ - INFO - Setting up models with DeepSeek integration...
+2025-09-27 19:34:21,484 - src.environment.topic_manager - INFO - Initialized TopicManager with 100 philosophical topics
+2025-09-27 19:34:37,197 - src.models.advanced_encoder - INFO - Advanced Transcendent Encoder initialized with 16 layers, 16 heads, 8192 FF dim
+2025-09-27 19:34:53,130 - src.models.advanced_encoder - INFO - Advanced Transcendent Decoder initialized with 16 layers, 16 heads, 8192 FF dim
+2025-09-27 19:34:55,264 - __main__ - INFO - Models setup completed with 10 DeepSeek-enhanced agents
+2025-09-27 19:34:55,264 - __main__ - INFO - Starting DeepSeek-guided training for 30 epochs...
+2025-09-27 19:34:55,264 - __main__ - WARNING - Error evaluating topic 24: 'NoneType' object has no attribute 'unsqueeze'
+2025-09-27 19:34:55,265 - __main__ - WARNING - Error evaluating topic 5: 'NoneType' object has no attribute 'unsqueeze'
+2025-09-27 19:34:55,265 - __main__ - WARNING - Error evaluating topic 74: 'NoneType' object has no attribute 'unsqueeze'
+2025-09-27 19:34:55,265 - __main__ - WARNING - Error evaluating topic 86: 'NoneType' object has no attribute 'unsqueeze'
+2025-09-27 19:34:55,265 - __main__ - WARNING - Error evaluating topic 89: 'NoneType' object has no attribute 'unsqueeze'
+2025-09-27 19:34:55,267 - __main__ - ERROR - DeepSeek training failed: 'NoneType' object has no attribute 'unsqueeze'
+2025-09-27 19:35:32,048 - configs.hardware_config - INFO - Hardware Config: 80 CPUs, 1 GPUs, Ray: 40 CPUs, 1 GPUs
+2025-09-27 19:35:32,049 - configs.training_config - INFO - Training configuration initialized
+2025-09-27 19:35:32,049 - src.integrations.deepseek_integration - INFO - DeepSeek integration initialized with model: deepseek-r1:32b
+2025-09-27 19:35:32,049 - src.utils.monitoring - INFO - SystemMonitor initialized
+2025-09-27 19:35:32,049 - __main__ - INFO - DeepSeek Enhanced Trainer initialized
+2025-09-27 19:35:32,049 - __main__ - INFO - Setting up models with DeepSeek integration...
+2025-09-27 19:35:32,392 - src.environment.topic_manager - INFO - Initialized TopicManager with 100 philosophical topics
+2025-09-27 19:35:46,685 - src.models.advanced_encoder - INFO - Advanced Transcendent Encoder initialized with 16 layers, 16 heads, 8192 FF dim
+2025-09-27 19:36:01,358 - src.models.advanced_encoder - INFO - Advanced Transcendent Decoder initialized with 16 layers, 16 heads, 8192 FF dim
+2025-09-27 19:36:03,418 - __main__ - INFO - Models setup completed with 10 DeepSeek-enhanced agents
+2025-09-27 19:36:03,418 - __main__ - INFO - Starting DeepSeek-guided training for 30 epochs...
+2025-09-27 19:36:04,060 - __main__ - WARNING - Error evaluating topic 94: shape '[1, 1, 2048]' is invalid for input of size 32768
+2025-09-27 19:36:04,061 - __main__ - WARNING - Error evaluating topic 4: shape '[1, 1, 2048]' is invalid for input of size 32768
+2025-09-27 19:36:04,062 - __main__ - WARNING - Error evaluating topic 18: shape '[1, 1, 2048]' is invalid for input of size 32768
+2025-09-27 19:36:04,063 - __main__ - WARNING - Error evaluating topic 42: shape '[1, 1, 2048]' is invalid for input of size 32768
+2025-09-27 19:36:04,064 - __main__ - WARNING - Error evaluating topic 19: shape '[1, 1, 2048]' is invalid for input of size 32768
+2025-09-27 19:36:04,067 - __main__ - ERROR - DeepSeek training failed: shape '[1, 1, 2048]' is invalid for input of size 32768

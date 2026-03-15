@@ -1,0 +1,93 @@
+{
+  "training_summary": {
+    "total_epochs": 20,
+    "total_debates": 100,
+    "transcendence_achievements": 194,
+    "best_transcendence_score": 0.9
+  },
+  "performance_metrics": {
+    "debate_success_rate": 1.0,
+    "protocol_evolution_rate": 0.0,
+    "transcendence_achievement_rate": 0.0,
+    "communication_efficiency": 0.5,
+    "overall_training_quality": 0.63
+  },
+  "evolution_statistics": {
+    "total_evolutions": 0,
+    "successful_evolutions": 0,
+    "failed_evolutions": 0,
+    "success_rate": 0.0,
+    "average_performance": 0.0,
+    "transcendence_achievements": 0,
+    "agent_evolution_paths": 0,
+    "recent_performance_history": 0
+  },
+  "agent_evolution_summaries": {
+    "agent_1_analytical": {
+      "agent_id": "agent_1_analytical",
+      "evolutions": 0,
+      "current_protocol": "unknown"
+    },
+    "agent_2_transcendental": {
+      "agent_id": "agent_2_transcendental",
+      "evolutions": 0,
+      "current_protocol": "unknown"
+    },
+    "agent_3_existential": {
+      "agent_id": "agent_3_existential",
+      "evolutions": 0,
+      "current_protocol": "unknown"
+    },
+    "agent_4_pragmatic": {
+      "agent_id": "agent_4_pragmatic",
+      "evolutions": 0,
+      "current_protocol": "unknown"
+    },
+    "agent_5_scientific": {
+      "agent_id": "agent_5_scientific",
+      "evolutions": 0,
+      "current_protocol": "unknown"
+    },
+    "agent_6_mystical": {
+      "agent_id": "agent_6_mystical",
+      "evolutions": 0,
+      "current_protocol": "unknown"
+    },
+    "agent_7_skeptical": {
+      "agent_id": "agent_7_skeptical",
+      "evolutions": 0,
+      "current_protocol": "unknown"
+    },
+    "agent_8_idealistic": {
+      "agent_id": "agent_8_idealistic",
+      "evolutions": 0,
+      "current_protocol": "unknown"
+    },
+    "agent_9_nihilistic": {
+      "agent_id": "agent_9_nihilistic",
+      "evolutions": 0,
+      "current_protocol": "unknown"
+    },
+    "agent_10_holistic": {
+      "agent_id": "agent_10_holistic",
+      "evolutions": 0,
+      "current_protocol": "unknown"
+    }
+  },
+  "system_statistics": {
+    "gpu": {
+      "utilization": 12.0,
+      "memory_used": 2305.0,
+      "memory_total": 24576.0,
+      "temperature": 50.0
+    },
+    "cpu": {
+      "usage": 0.8,
+      "memory_percent": 4.7,
+      "memory_available": 239.67961502075195
+    },
+    "timestamp": 1759023851.2654684
+  },
+  "training_history_length": 100,
+  "timestamp": 1759023851.265492
+}

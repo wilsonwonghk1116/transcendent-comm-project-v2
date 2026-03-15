@@ -1,0 +1,298 @@
+{
+  "epoch": 10,
+  "evolution_metrics": {
+    "total_debates": 3,
+    "protocol_evolutions": 20,
+    "transcendence_achievements": 3,
+    "transcendent_agents": 0,
+    "average_efficiency": 0.7862763727155561,
+    "average_transcendence": 0.8627637271555599
+  },
+  "evolution_progress": {
+    "evolution_agent_1_analytical": {
+      "current_protocol_index": 2,
+      "current_protocol": "CommunicationProtocol.SONIC_CODE",
+      "evolution_count": 2,
+      "transcendence_score": 0.9759179372585062,
+      "evolution_history": [
+        {
+          "epoch": 5,
+          "from_protocol": "human_language",
+          "to_protocol": "vector_embedding",
+          "trigger_reason": "Epoch milestone"
+        },
+        {
+          "epoch": 10,
+          "from_protocol": "vector_embedding",
+          "to_protocol": "sonic_code",
+          "trigger_reason": "Mid-training milestone"
+        }
+      ]
+    },
+    "evolution_agent_2_transcendental": {
+      "current_protocol_index": 2,
+      "current_protocol": "CommunicationProtocol.SONIC_CODE",
+      "evolution_count": 2,
+      "transcendence_score": 0.997675873146515,
+      "evolution_history": [
+        {
+          "epoch": 5,
+          "from_protocol": "human_language",
+          "to_protocol": "vector_embedding",
+          "trigger_reason": "Epoch milestone"
+        },
+        {
+          "epoch": 10,
+          "from_protocol": "vector_embedding",
+          "to_protocol": "sonic_code",
+          "trigger_reason": "Mid-training milestone"
+        }
+      ]
+    },
+    "evolution_agent_3_existential": {
+      "current_protocol_index": 2,
+      "current_protocol": "CommunicationProtocol.SONIC_CODE",
+      "evolution_count": 2,
+      "transcendence_score": 0.9989077448331376,
+      "evolution_history": [
+        {
+          "epoch": 5,
+          "from_protocol": "human_language",
+          "to_protocol": "vector_embedding",
+          "trigger_reason": "Epoch milestone"
+        },
+        {
+          "epoch": 10,
+          "from_protocol": "vector_embedding",
+          "to_protocol": "sonic_code",
+          "trigger_reason": "Mid-training milestone"
+        }
+      ]
+    },
+    "evolution_agent_4_pragmatic": {
+      "current_protocol_index": 2,
+      "current_protocol": "CommunicationProtocol.SONIC_CODE",
+      "evolution_count": 2,
+      "transcendence_score": 0.9917717509907498,
+      "evolution_history": [
+        {
+          "epoch": 5,
+          "from_protocol": "human_language",
+          "to_protocol": "vector_embedding",
+          "trigger_reason": "Epoch milestone"
+        },
+        {
+          "epoch": 10,
+          "from_protocol": "vector_embedding",
+          "to_protocol": "sonic_code",
+          "trigger_reason": "Mid-training milestone"
+        }
+      ]
+    },
+    "evolution_agent_5_scientific": {
+      "current_protocol_index": 2,
+      "current_protocol": "CommunicationProtocol.SONIC_CODE",
+      "evolution_count": 2,
+      "transcendence_score": 0.0,
+      "evolution_history": [
+        {
+          "epoch": 5,
+          "from_protocol": "human_language",
+          "to_protocol": "vector_embedding",
+          "trigger_reason": "Epoch milestone"
+        },
+        {
+          "epoch": 10,
+          "from_protocol": "vector_embedding",
+          "to_protocol": "sonic_code",
+          "trigger_reason": "Mid-training milestone"
+        }
+      ]
+    },
+    "evolution_agent_6_mystical": {
+      "current_protocol_index": 2,
+      "current_protocol": "CommunicationProtocol.SONIC_CODE",
+      "evolution_count": 2,
+      "transcendence_score": 0.0,
+      "evolution_history": [
+        {
+          "epoch": 5,
+          "from_protocol": "human_language",
+          "to_protocol": "vector_embedding",
+          "trigger_reason": "Epoch milestone"
+        },
+        {
+          "epoch": 10,
+          "from_protocol": "vector_embedding",
+          "to_protocol": "sonic_code",
+          "trigger_reason": "Mid-training milestone"
+        }
+      ]
+    },
+    "evolution_agent_7_skeptical": {
+      "current_protocol_index": 2,
+      "current_protocol": "CommunicationProtocol.SONIC_CODE",
+      "evolution_count": 2,
+      "transcendence_score": 0.0,
+      "evolution_history": [
+        {
+          "epoch": 5,
+          "from_protocol": "human_language",
+          "to_protocol": "vector_embedding",
+          "trigger_reason": "Epoch milestone"
+        },
+        {
+          "epoch": 10,
+          "from_protocol": "vector_embedding",
+          "to_protocol": "sonic_code",
+          "trigger_reason": "Mid-training milestone"
+        }
+      ]
+    },
+    "evolution_agent_8_idealistic": {
+      "current_protocol_index": 2,
+      "current_protocol": "CommunicationProtocol.SONIC_CODE",
+      "evolution_count": 2,
+      "transcendence_score": 0.0,
+      "evolution_history": [
+        {
+          "epoch": 5,
+          "from_protocol": "human_language",
+          "to_protocol": "vector_embedding",
+          "trigger_reason": "Epoch milestone"
+        },
+        {
+          "epoch": 10,
+          "from_protocol": "vector_embedding",
+          "to_protocol": "sonic_code",
+          "trigger_reason": "Mid-training milestone"
+        }
+      ]
+    },
+    "evolution_agent_9_nihilistic": {
+      "current_protocol_index": 2,
+      "current_protocol": "CommunicationProtocol.SONIC_CODE",
+      "evolution_count": 2,
+      "transcendence_score": 0.0,
+      "evolution_history": [
+        {
+          "epoch": 5,
+          "from_protocol": "human_language",
+          "to_protocol": "vector_embedding",
+          "trigger_reason": "Epoch milestone"
+        },
+        {
+          "epoch": 10,
+          "from_protocol": "vector_embedding",
+          "to_protocol": "sonic_code",
+          "trigger_reason": "Mid-training milestone"
+        }
+      ]
+    },
+    "evolution_agent_10_holistic": {
+      "current_protocol_index": 2,
+      "current_protocol": "CommunicationProtocol.SONIC_CODE",
+      "evolution_count": 2,
+      "transcendence_score": 0.0,
+      "evolution_history": [
+        {
+          "epoch": 5,
+          "from_protocol": "human_language",
+          "to_protocol": "vector_embedding",
+          "trigger_reason": "Epoch milestone"
+        },
+        {
+          "epoch": 10,
+          "from_protocol": "vector_embedding",
+          "to_protocol": "sonic_code",
+          "trigger_reason": "Mid-training milestone"
+        }
+      ]
+    }
+  },
+  "evolution_milestones": [
+    {
+      "epoch": 1,
+      "transcendent_agents": 0,
+      "protocol_evolutions": 0,
+      "transcendence_achievements": 0,
+      "average_transcendence": 0.10000000000000002,
+      "timestamp": 1759207111.3553617
+    },
+    {
+      "epoch": 2,
+      "transcendent_agents": 0,
+      "protocol_evolutions": 0,
+      "transcendence_achievements": 0,
+      "average_transcendence": 0.10000000000000002,
+      "timestamp": 1759207111.3629813
+    },
+    {
+      "epoch": 3,
+      "transcendent_agents": 0,
+      "protocol_evolutions": 0,
+      "transcendence_achievements": 0,
+      "average_transcendence": 0.10000000000000002,
+      "timestamp": 1759207111.3712409
+    },
+    {
+      "epoch": 4,
+      "transcendent_agents": 0,
+      "protocol_evolutions": 0,
+      "transcendence_achievements": 0,
+      "average_transcendence": 0.10000000000000002,
+      "timestamp": 1759207111.3791816
+    },
+    {
+      "epoch": 5,
+      "transcendent_agents": 0,
+      "protocol_evolutions": 10,
+      "transcendence_achievements": 0,
+      "average_transcendence": 0.4000000000000001,
+      "timestamp": 1759207111.4201694
+    },
+    {
+      "epoch": 6,
+      "transcendent_agents": 0,
+      "protocol_evolutions": 10,
+      "transcendence_achievements": 0,
+      "average_transcendence": 0.4000000000000001,
+      "timestamp": 1759207111.4509056
+    },
+    {
+      "epoch": 7,
+      "transcendent_agents": 0,
+      "protocol_evolutions": 10,
+      "transcendence_achievements": 0,
+      "average_transcendence": 0.4000000000000001,
+      "timestamp": 1759207111.484121
+    },
+    {
+      "epoch": 8,
+      "transcendent_agents": 0,
+      "protocol_evolutions": 10,
+      "transcendence_achievements": 0,
+      "average_transcendence": 0.4000000000000001,
+      "timestamp": 1759207111.5188565
+    },
+    {
+      "epoch": 9,
+      "transcendent_agents": 0,
+      "protocol_evolutions": 10,
+      "transcendence_achievements": 0,
+      "average_transcendence": 0.4000000000000001,
+      "timestamp": 1759207111.5488064
+    },
+    {
+      "epoch": 10,
+      "transcendent_agents": 0,
+      "protocol_evolutions": 20,
+      "transcendence_achievements": 3,
+      "average_transcendence": 0.8627637271555599,
+      "timestamp": 1759207111.5542202
+    }
+  ],
+  "total_debates": 30,
+  "transcendence_achievements": 3,
+  "timestamp": 1759207111.5545757
+}

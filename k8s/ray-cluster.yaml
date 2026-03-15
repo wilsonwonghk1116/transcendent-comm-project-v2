@@ -1,0 +1,128 @@
+apiVersion: ray.io/v1
+kind: RayCluster
+metadata:
+  name: transcendent-ray-cluster
+  namespace: transcendent-comm
+spec:
+  # Ray version
+  rayVersion: '2.8.0'
+  
+  # Head node configuration
+  headGroupSpec:
+    rayStartParams:
+      dashboard-host: '0.0.0.0'
+      port: '10001'
+      num-cpus: '4'
+      num-gpus: '1'
+    template:
+      spec:
+        containers:
+        - name: ray-head
+          image: transcendent-comm:latest
+          imagePullPolicy: Always
+          ports:
+          - containerPort: 10001
+            name: client
+          - containerPort: 8265
+            name: dashboard
+          - containerPort: 6379
+            name: gcs-server
+          resources:
+            limits:
+              cpu: '4'
+              memory: '8Gi'
+              nvidia.com/gpu: '1'
+            requests:
+              cpu: '2'
+              memory: '4Gi'
+              nvidia.com/gpu: '1'
+          env:
+          - name: RAY_DISABLE_IMPORT_WARNING
+            value: '1'
+          - name: CUDA_VISIBLE_DEVICES
+            value: '0'
+          volumeMounts:
+          - name: checkpoint-storage
+            mountPath: /app/checkpoints
+          - name: log-storage
+            mountPath: /app/logs
+        volumes:
+        - name: checkpoint-storage
+          persistentVolumeClaim:
+            claimName: checkpoint-pvc
+        - name: log-storage
+          persistentVolumeClaim:
+            claimName: log-pvc
+        nodeSelector:
+          accelerator: nvidia-tesla-3090
+  
+  # Worker node configuration
+  workerGroupSpecs:
+  - groupName: transcendent-workers
+    replicas: 3
+    minReplicas: 1
+    maxReplicas: 10
+    rayStartParams:
+      num-cpus: '8'
+      num-gpus: '0'
+    template:
+      spec:
+        containers:
+        - name: ray-worker
+          image: transcendent-comm:latest
+          imagePullPolicy: Always
+          resources:
+            limits:
+              cpu: '8'
+              memory: '16Gi'
+            requests:
+              cpu: '4'
+              memory: '8Gi'
+          env:
+          - name: RAY_DISABLE_IMPORT_WARNING
+            value: '1'
+          volumeMounts:
+          - name: checkpoint-storage
+            mountPath: /app/checkpoints
+          - name: log-storage
+            mountPath: /app/logs
+        volumes:
+        - name: checkpoint-storage
+          persistentVolumeClaim:
+            claimName: checkpoint-pvc
+        - name: log-storage
+          persistentVolumeClaim:
+            claimName: log-pvc
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: transcendent-ray-head
+  namespace: transcendent-comm
+spec:
+  selector:
+    ray.io/node-type: head
+  ports:
+  - name: client
+    port: 10001
+    targetPort: 10001
+  - name: dashboard
+    port: 8265
+    targetPort: 8265
+  type: ClusterIP
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: transcendent-ray-dashboard
+  namespace: transcendent-comm
+spec:
+  selector:
+    ray.io/node-type: head
+  ports:
+  - name: dashboard
+    port: 8265
+    targetPort: 8265
+  type: LoadBalancer

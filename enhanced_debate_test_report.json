@@ -1,0 +1,141 @@
+{
+  "test_summary": {
+    "total_tests": 16,
+    "passed": 16,
+    "failed": 0,
+    "success_rate": 100.0,
+    "timestamp": 1759011760.2300434
+  },
+  "detailed_results": {
+    "core_components": {
+      "passed": 3,
+      "failed": 0,
+      "tests": [
+        {
+          "component": "TopicManager",
+          "status": "PASS",
+          "details": "100 topics loaded"
+        },
+        {
+          "component": "DeepSeek Integration",
+          "status": "PASS",
+          "details": "Integration initialized"
+        },
+        {
+          "component": "Sonic Code Generator",
+          "status": "PASS",
+          "details": "Generator working"
+        }
+      ]
+    },
+    "agent_system": {
+      "passed": 3,
+      "failed": 0,
+      "tests": [
+        {
+          "component": "Agent Initialization",
+          "status": "PASS",
+          "details": "Agent created successfully"
+        },
+        {
+          "component": "Agent Response Generation",
+          "status": "PASS",
+          "details": "Response generated"
+        },
+        {
+          "component": "Agent Protocol Evolution",
+          "status": "PASS",
+          "details": "Protocol evolved"
+        }
+      ]
+    },
+    "debate_environment": {
+      "passed": 2,
+      "failed": 0,
+      "tests": [
+        {
+          "component": "Debate Environment Init",
+          "status": "PASS",
+          "details": "Environment initialized"
+        },
+        {
+          "component": "Agent Registration",
+          "status": "PASS",
+          "details": "Agent registered"
+        }
+      ]
+    },
+    "communication_evolution": {
+      "passed": 2,
+      "failed": 0,
+      "tests": [
+        {
+          "component": "Evolution System Init",
+          "status": "PASS",
+          "details": "System initialized"
+        },
+        {
+          "component": "Evolution Trigger Analysis",
+          "status": "PASS",
+          "details": "Trigger detected"
+        }
+      ]
+    },
+    "sonic_code_system": {
+      "passed": 2,
+      "failed": 0,
+      "tests": [
+        {
+          "component": "Sonic Code Generation",
+          "status": "PASS",
+          "details": "Code generated"
+        },
+        {
+          "component": "Sonic Code Evaluation",
+          "status": "PASS",
+          "details": "Evaluation working"
+        }
+      ]
+    },
+    "integration": {
+      "passed": 2,
+      "failed": 0,
+      "tests": [
+        {
+          "component": "Enhanced Debate Trainer",
+          "status": "PASS",
+          "details": "Trainer initialized"
+        },
+        {
+          "component": "Component Setup",
+          "status": "PASS",
+          "details": "Components setup"
+        }
+      ]
+    },
+    "performance": {
+      "passed": 2,
+      "failed": 0,
+      "tests": [
+        {
+          "component": "GPU Performance",
+          "status": "PASS",
+          "details": "GPU operations in 0.00s"
+        },
+        {
+          "component": "Memory Usage",
+          "status": "PASS",
+          "details": "Memory increase: 0.4MB"
+        }
+      ]
+    }
+  },
+  "system_info": {
+    "device": "cuda",
+    "cuda_available": true,
+    "pytorch_version": "2.7.1+cu118"
+  },
+  "recommendations": [
+    "\ud83c\udf89 All tests passed! The enhanced debate system is ready for training."
+  ]
+}

@@ -1,0 +1,84 @@
+2025-09-27 20:54:57,507 - src.integrations.deepseek_integration - INFO - DeepSeek integration initialized with model: deepseek-r1:32b
+2025-09-27 20:54:57,507 - src.utils.monitoring - INFO - SystemMonitor initialized
+2025-09-27 20:54:57,507 - __main__ - INFO - Simple DeepSeek Enhanced Trainer initialized
+2025-09-27 20:54:57,507 - __main__ - INFO - Setting up simplified models with DeepSeek integration...
+2025-09-27 20:54:57,905 - src.environment.topic_manager - INFO - Initialized TopicManager with 100 philosophical topics
+/home/w1/Project/DAO/transcendent-comm-project/src/models/transcendent_encoder.py:101: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  self.scaler = GradScaler()
+2025-09-27 20:54:58,436 - src.models.transcendent_encoder - INFO - Initialized TranscendentEncoder with 1024D protocol, 6 layers
+/home/w1/Project/DAO/transcendent-comm-project/src/models/transcendent_decoder.py:100: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  self.scaler = GradScaler()
+2025-09-27 20:54:58,905 - src.models.transcendent_decoder - INFO - Initialized TranscendentDecoder with 1024D protocol -> 512D output
+2025-09-27 20:55:00,154 - __main__ - INFO - Simplified models setup completed with 3 DeepSeek-enhanced agents
+2025-09-27 20:55:00,154 - __main__ - INFO - Starting simplified DeepSeek-guided training for 20 epochs...
+/home/w1/Project/DAO/transcendent-comm-project/src/models/transcendent_encoder.py:210: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+/home/w1/Project/DAO/transcendent-comm-project/src/models/transcendent_encoder.py:111: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+2025-09-27 21:11:02,769 - __main__ - ERROR - DeepSeek simple training failed: The size of tensor a (32) must match the size of tensor b (8) at non-singleton dimension 2
+Traceback (most recent call last):
+  File "/home/w1/Project/DAO/transcendent-comm-project/deepseek_simple_training.py", line 385, in <module>
+    asyncio.run(main())
+  File "/home/w1/anaconda3/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/home/w1/anaconda3/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/anaconda3/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/w1/Project/DAO/transcendent-comm-project/deepseek_simple_training.py", line 369, in main
+    await trainer.train_with_deepseek_guidance(num_epochs=20)
+  File "/home/w1/Project/DAO/transcendent-comm-project/deepseek_simple_training.py", line 250, in train_with_deepseek_guidance
+    train_metrics = await self.train_neural_networks(epoch, epoch_analyses)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/Project/DAO/transcendent-comm-project/deepseek_simple_training.py", line 179, in train_neural_networks
+    encoder_output = self.encoder(encoder_input)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/anaconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/anaconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/Project/DAO/transcendent-comm-project/src/models/transcendent_encoder.py", line 211, in forward
+    protocol = self._encode_philosophical_concept(concept_embedding)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/Project/DAO/transcendent-comm-project/src/models/transcendent_encoder.py", line 112, in _encode_philosophical_concept
+    protocol = self.quantum_encoder(concept_embedding)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/anaconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/anaconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/Project/DAO/transcendent-comm-project/src/models/quantum_attention.py", line 296, in forward
+    x = layer(x)
+        ^^^^^^^^
+  File "/home/w1/anaconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/anaconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/Project/DAO/transcendent-comm-project/src/models/quantum_attention.py", line 185, in forward
+    attn_output, _ = self.attention(x, x, x, key_padding_mask, attn_mask)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/anaconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/anaconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/Project/DAO/transcendent-comm-project/src/models/quantum_attention.py", line 119, in forward
+    attn_weights = self._compute_quantum_attention_weights(q, k)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/Project/DAO/transcendent-comm-project/src/models/quantum_attention.py", line 85, in _compute_quantum_attention_weights
+    entangled_attn = self._apply_quantum_entanglement(attn_flat)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/Project/DAO/transcendent-comm-project/src/models/quantum_attention.py", line 64, in _apply_quantum_entanglement
+    phase_shifted = entangled * torch.exp(1j * self.phase_shift.unsqueeze(0).unsqueeze(0))
+                    ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+RuntimeError: The size of tensor a (32) must match the size of tensor b (8) at non-singleton dimension 2

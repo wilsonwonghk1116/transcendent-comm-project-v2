@@ -1,0 +1,26 @@
+2025-09-27 19:38:31,805 - src.integrations.deepseek_integration - INFO - DeepSeek integration initialized with model: deepseek-r1:32b
+2025-09-27 19:38:31,806 - src.utils.monitoring - INFO - SystemMonitor initialized
+2025-09-27 19:38:31,806 - __main__ - INFO - Simple DeepSeek Enhanced Trainer initialized
+2025-09-27 19:38:31,806 - __main__ - INFO - Setting up simplified models with DeepSeek integration...
+2025-09-27 19:38:32,199 - src.environment.topic_manager - INFO - Initialized TopicManager with 100 philosophical topics
+2025-09-27 19:38:32,199 - __main__ - ERROR - DeepSeek simple training failed: TranscendentEncoder.__init__() got an unexpected keyword argument 'ff_dim'
+2025-09-27 19:39:24,259 - src.integrations.deepseek_integration - INFO - DeepSeek integration initialized with model: deepseek-r1:32b
+2025-09-27 19:39:24,259 - src.utils.monitoring - INFO - SystemMonitor initialized
+2025-09-27 19:39:24,259 - __main__ - INFO - Simple DeepSeek Enhanced Trainer initialized
+2025-09-27 19:39:24,259 - __main__ - INFO - Setting up simplified models with DeepSeek integration...
+2025-09-27 19:39:24,616 - src.environment.topic_manager - INFO - Initialized TopicManager with 100 philosophical topics
+2025-09-27 19:39:25,169 - src.models.transcendent_encoder - INFO - Initialized TranscendentEncoder with 1024D protocol, 6 layers
+2025-09-27 19:39:25,651 - src.models.transcendent_decoder - INFO - Initialized TranscendentDecoder with 1024D protocol -> 512D output
+2025-09-27 19:39:26,913 - __main__ - INFO - Simplified models setup completed with 3 DeepSeek-enhanced agents
+2025-09-27 19:39:26,913 - __main__ - INFO - Starting simplified DeepSeek-guided training for 20 epochs...
+2025-09-27 19:51:57,621 - __main__ - ERROR - DeepSeek simple training failed: 'Tensor' object has no attribute 'get'
+2025-09-27 20:54:57,507 - src.integrations.deepseek_integration - INFO - DeepSeek integration initialized with model: deepseek-r1:32b
+2025-09-27 20:54:57,507 - src.utils.monitoring - INFO - SystemMonitor initialized
+2025-09-27 20:54:57,507 - __main__ - INFO - Simple DeepSeek Enhanced Trainer initialized
+2025-09-27 20:54:57,507 - __main__ - INFO - Setting up simplified models with DeepSeek integration...
+2025-09-27 20:54:57,905 - src.environment.topic_manager - INFO - Initialized TopicManager with 100 philosophical topics
+2025-09-27 20:54:58,436 - src.models.transcendent_encoder - INFO - Initialized TranscendentEncoder with 1024D protocol, 6 layers
+2025-09-27 20:54:58,905 - src.models.transcendent_decoder - INFO - Initialized TranscendentDecoder with 1024D protocol -> 512D output
+2025-09-27 20:55:00,154 - __main__ - INFO - Simplified models setup completed with 3 DeepSeek-enhanced agents
+2025-09-27 20:55:00,154 - __main__ - INFO - Starting simplified DeepSeek-guided training for 20 epochs...
+2025-09-27 21:11:02,769 - __main__ - ERROR - DeepSeek simple training failed: The size of tensor a (32) must match the size of tensor b (8) at non-singleton dimension 2

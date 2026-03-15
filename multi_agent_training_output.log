@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/w1/Project/DAO/transcendent-comm-project/multi_agent_training.py", line 19, in <module>
+    from src.environment.advanced_debate_env import AdvancedDebateEnvironment
+  File "/home/w1/Project/DAO/transcendent-comm-project/src/environment/advanced_debate_env.py", line 18, in <module>
+    from src.environment.advanced_agent import AdvancedTranscendentAgent, AgentPersonality, CommunicationProtocol
+  File "/home/w1/Project/DAO/transcendent-comm-project/src/environment/advanced_agent.py", line 44, in <module>
+    @ray.remote
+     ^^^
+NameError: name 'ray' is not defined

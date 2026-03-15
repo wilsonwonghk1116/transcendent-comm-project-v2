@@ -1,0 +1,205 @@
+.
+├── app
+│   ├── components
+│   │   ├── analytics.py
+│   │   ├── controls.py
+│   │   ├── debate_view.py
+│   │   ├── __init__.py
+│   │   ├── __pycache__
+│   │   ├── questions.py
+│   │   └── visualizer.py
+│   ├── data_sources.py
+│   ├── gui_app.py
+│   ├── __init__.py
+│   ├── protocol_viz.py
+│   ├── __pycache__
+│   │   ├── data_sources.cpython-312.pyc
+│   │   ├── __init__.cpython-312.pyc
+│   │   ├── protocol_viz.cpython-312.pyc
+│   │   └── state.cpython-312.pyc
+│   ├── run_control.py
+│   ├── state.py
+│   └── translators.py
+├── BUSINESS_CASE.md
+├── checkpoints
+│   ├── enhanced_debate
+│   │   ├── epoch_12_checkpoint.json
+│   │   ├── epoch_15_checkpoint.json
+│   │   ├── epoch_18_checkpoint.json
+│   │   ├── epoch_3_checkpoint.json
+│   │   ├── epoch_6_checkpoint.json
+│   │   └── epoch_9_checkpoint.json
+│   ├── epoch_100.pth
+│   ├── epoch_20.pth
+│   ├── epoch_40.pth
+│   ├── epoch_60.pth
+│   ├── epoch_80.pth
+│   ├── final_model.pth
+│   ├── forced_evolution
+│   │   ├── epoch_10_forced_evolution.json
+│   │   ├── epoch_15_forced_evolution.json
+│   │   ├── epoch_20_forced_evolution.json
+│   │   └── epoch_5_forced_evolution.json
+│   └── transparent
+│       └── epoch_3_transparent.json
+├── chinese_philosophy_debate_output.log
+├── chinese_philosophy_debate.py
+├── chinese_philosophy_debates
+│   └── debate_1759207380.json
+├── configs
+│   ├── hardware_config.py
+│   ├── hardware_config.yaml
+│   ├── __pycache__
+│   │   ├── hardware_config.cpython-312.pyc
+│   │   └── training_config.cpython-312.pyc
+│   ├── training_config.py
+│   └── training_config.yaml
+├── data
+├── DEEPSEEK_INTEGRATION_GUIDE.md
+├── deepseek_simple_training.log
+├── deepseek_simple_training_output.log
+├── deepseek_simple_training.py
+├── deepseek_training.log
+├── deepseek_training_output.log
+├── deepseek_training.py
+├── demo_forced_evolution.log
+├── demo_transcendent_platform.log
+├── docker
+│   ├── docker-compose.production.yml
+│   ├── docker-compose.yml
+│   ├── Dockerfile
+│   ├── Dockerfile.production
+│   └── requirements.production.txt
+├── enhanced_debate_final_report.json
+├── ENHANCED_DEBATE_SYSTEM_COMPLETE.md
+├── enhanced_debate_test_report.json
+├── enhanced_debate_training_fixed_output.log
+├── enhanced_debate_training_output.log
+├── enhanced_debate_training.py
+├── EXECUTIVE_SUMMARY.md
+├── FINAL_SUMMARY.md
+├── FINAL_TRAINING_STATUS.md
+├── FINAL_TRANSCENDENT_RESEARCH_SUMMARY.md
+├── forced_evolution_final_report.json
+├── forced_evolution_output.log
+├── forced_transcendent_evolution.py
+├── forex_transcendent_integration_demo.json
+├── generate_sample_debate_data.py
+├── GUI_IMPLEMENTATION_COMPLETE.md
+├── GUI_README.md
+├── intensive_training_output.log
+├── intensive_training.py
+├── INVESTOR_PACKAGE_OVERVIEW.md
+├── INVESTOR_PRESENTATION.md
+├── k8s
+│   ├── namespace.yaml
+│   ├── ray-cluster.yaml
+│   ├── storage.yaml
+│   └── training-deployment.yaml
+├── LIVE_TRAINING_STATUS.md
+├── logs
+├── monitoring
+│   ├── grafana
+│   │   └── dashboards
+│   └── prometheus.yml
+├── multi_agent_training_output.log
+├── multi_agent_training.py
+├── outputs
+├── PROJECT_SUMMARY.md
+├── project_tree.txt
+├── __pycache__
+│   ├── enhanced_debate_training.cpython-312.pyc
+│   └── transcendent_communication_platform.cpython-312.pyc
+├── README.md
+├── replicate_gpt5_research.py
+├── replicate_research_results.json
+├── requirements_gui.txt
+├── requirements.txt
+├── research_transcendent_applications.py
+├── run_complete_demo.sh
+├── scripts
+│   ├── deploy.sh
+│   ├── run_gui.sh
+│   └── start_training.py
+├── simple_test.py
+├── src
+│   ├── api
+│   │   └── main.py
+│   ├── environment
+│   │   ├── advanced_agent.py
+│   │   ├── advanced_debate_env.py
+│   │   ├── agent_base.py
+│   │   ├── enhanced_philosophical_agents.py
+│   │   ├── philosophical_debate_env.py
+│   │   ├── __pycache__
+│   │   ├── topic_manager.py
+│   │   └── transcendent_debate_env.py
+│   ├── evolution
+│   │   ├── communication_protocol_evolution.py
+│   │   ├── protocol_genetics.py
+│   │   └── __pycache__
+│   ├── integrations
+│   │   ├── deepseek_integration.py
+│   │   └── __pycache__
+│   ├── models
+│   │   ├── advanced_encoder.py
+│   │   ├── __pycache__
+│   │   ├── quantum_attention.py
+│   │   ├── sonic_code_generator.py
+│   │   ├── transcendent_decoder.py
+│   │   └── transcendent_encoder.py
+│   ├── monitoring
+│   │   ├── analytics_dashboard.py
+│   │   ├── debate_dashboard.py
+│   │   └── mlflow_integration.py
+│   ├── training
+│   │   ├── curriculum_trainer.py
+│   │   └── maddpg_transcendent.py
+│   └── utils
+│       ├── monitoring.py
+│       └── __pycache__
+├── start_gui.sh
+├── start_simple_training.py
+├── TECHNICAL_ARCHITECTURE.md
+├── test_enhanced_debate_system.py
+├── tests
+├── test_system.py
+├── TRAINING_STATUS.md
+├── transcendent_applications_analysis.py
+├── TRANSCENDENT_COMMUNICATION_ACHIEVEMENT_SUMMARY.md
+├── transcendent_communication_platform.py
+├── transcendent_debates
+│   ├── debate_1_1759274670.json
+│   ├── debate_1_1759274692.json
+│   ├── debate_2_1759274692.json
+│   ├── debate_3_1759274692.json
+│   ├── debate_36_1759025107.json
+│   ├── debate_4_1759274692.json
+│   ├── debate_5_1759274692.json
+│   └── debate_93_1759207117.json
+├── transcendent_forex_analysis.py
+├── transcendent_forex_comprehensive_report.json
+├── transcendent_forex_integration.py
+├── TRANSCENDENT_FOREX_REVOLUTION.md
+├── transcendent_platform_output.log
+├── transcendent_protocol_30.png
+├── transcendent_protocol_50.png
+├── transcendent_protocol_70.png
+├── transcendent_protocol_85.png
+├── transcendent_protocol_95.png
+├── transcendent_protocol_99.png
+├── transcendent_protocol_comprehensive_analysis.json
+├── transcendent_protocol_explanation.png
+├── transcendent_protocol_main.png
+├── TRANSCENDENT_PROTOCOL_REAL_WORLD_APPLICATIONS.md
+├── transcendent_protocol_research_report.json
+├── TRANSCENDENT_PROTOCOL_VISUAL_GUIDE.md
+├── transparent_debate_final_report.json
+├── transparent_debate_output.log
+├── transparent_debate_training.py
+├── ultra_simple_deepseek_training.log
+├── ultra_simple_deepseek_training_output.log
+├── ultra_simple_deepseek_training.py
+└── visualize_transcendent_protocol.py
+
+38 directories, 165 files

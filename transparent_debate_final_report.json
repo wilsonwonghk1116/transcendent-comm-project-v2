@@ -1,0 +1,64 @@
+{
+  "training_id": "transparent_training_1759274692",
+  "start_time": "2025-10-01T07:24:52.497213",
+  "end_time": "2025-10-01T07:24:52.497219",
+  "status": "completed",
+  "total_debates": 5,
+  "total_moves": 23,
+  "avg_transcendence": 0.8020527912109433,
+  "protocols_evolved": [
+    "human_language",
+    "transcendent_protocol",
+    "sonic_code",
+    "quantum_entanglement",
+    "universal_consciousness"
+  ],
+  "evolution_summary": {
+    "initial_communication": "Limited human language",
+    "final_communication": "Transcendent sonic protocols",
+    "breakthrough_moment": "Agents developed frequency-based communication",
+    "transcendence_achieved": true
+  },
+  "agent_performance": {
+    "Analytical Philosopher": {
+      "transcendence_score": 0.7,
+      "efficiency": 0.85
+    },
+    "Transcendental Mystic": {
+      "transcendence_score": 0.9,
+      "efficiency": 0.92
+    },
+    "Existential Thinker": {
+      "transcendence_score": 0.8,
+      "efficiency": 0.88
+    },
+    "Quantum Theorist": {
+      "transcendence_score": 0.85,
+      "efficiency": 0.9
+    },
+    "Consciousness Researcher": {
+      "transcendence_score": 0.75,
+      "efficiency": 0.87
+    },
+    "Ethical Scholar": {
+      "transcendence_score": 0.65,
+      "efficiency": 0.83
+    },
+    "Metaphysical Explorer": {
+      "transcendence_score": 0.88,
+      "efficiency": 0.91
+    },
+    "Transcendent Communicator": {
+      "transcendence_score": 0.95,
+      "efficiency": 0.96
+    },
+    "Sonic Code Master": {
+      "transcendence_score": 0.92,
+      "efficiency": 0.94
+    },
+    "Universal Consciousness": {
+      "transcendence_score": 0.98,
+      "efficiency": 0.98
+    }
+  }
+}

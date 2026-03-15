@@ -1,0 +1,16 @@
+2025-09-27 22:16:49,120 - src.integrations.deepseek_integration - INFO - DeepSeek integration initialized with model: deepseek-r1:32b
+2025-09-27 22:16:49,120 - __main__ - INFO - Ultra-Simple DeepSeek Enhanced Trainer initialized
+2025-09-27 22:16:49,120 - __main__ - INFO - Setting up ultra-simple models with DeepSeek integration...
+2025-09-27 22:16:49,469 - src.environment.topic_manager - INFO - Initialized TopicManager with 100 philosophical topics
+2025-09-27 22:16:50,555 - __main__ - INFO - Ultra-simple models setup completed with 2 DeepSeek-enhanced agents
+2025-09-27 22:16:50,555 - __main__ - INFO - Starting ultra-simple DeepSeek-guided training for 10 epochs...
+2025-09-27 22:23:21,640 - __main__ - ERROR - Ultra-simple DeepSeek training failed: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+2025-09-27 23:43:45,778 - src.integrations.deepseek_integration - INFO - DeepSeek integration initialized with model: deepseek-r1:32b
+2025-09-27 23:43:45,778 - __main__ - INFO - Ultra-Simple DeepSeek Enhanced Trainer initialized
+2025-09-27 23:43:45,778 - __main__ - INFO - Setting up ultra-simple models with DeepSeek integration...
+2025-09-27 23:43:46,133 - src.environment.topic_manager - INFO - Initialized TopicManager with 100 philosophical topics
+2025-09-27 23:43:47,274 - __main__ - INFO - Ultra-simple models setup completed with 2 DeepSeek-enhanced agents
+2025-09-27 23:43:47,274 - __main__ - INFO - Starting ultra-simple DeepSeek-guided training for 10 epochs...
+2025-09-27 23:51:47,990 - __main__ - INFO - Epoch 1/10 completed in 480.72s
+2025-09-27 23:51:47,990 - __main__ - INFO - DeepSeek - Avg Confidence: 0.900, Avg Response Time: 120.14s
+2025-09-27 23:51:47,991 - __main__ - INFO - Neural - Loss: 0.0023, Fidelity: 0.0215

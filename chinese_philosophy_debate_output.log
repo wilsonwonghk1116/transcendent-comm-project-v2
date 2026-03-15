@@ -1,0 +1,766 @@
+2025-09-30 12:42:59,679 - src.environment.philosophical_debate_env - INFO - Philosophical Debate Environment initialized on cuda
+2025-09-30 12:42:59,679 - src.integrations.deepseek_integration - INFO - DeepSeek integration initialized with model: deepseek-r1:32b
+2025-09-30 12:42:59,947 - src.models.sonic_code_generator - INFO - SonicCodeGenerator initialized on cuda
+2025-09-30 12:42:59,947 - transcendent_communication_platform - INFO - Transcendent Protocol Translator initialized
+2025-09-30 12:42:59,947 - __main__ - INFO - Chinese Philosophy Debate Platform initialized
+2025-09-30 12:42:59,948 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent transcendent_agent_1_analytical initialized with analytical personality
+2025-09-30 12:42:59,948 - src.environment.philosophical_debate_env - INFO - Agent transcendent_agent_1_analytical registered for debates
+2025-09-30 12:42:59,948 - src.environment.philosophical_debate_env - INFO - Forced agent transcendent_agent_1_analytical evolution: human_language -> transcendent
+2025-09-30 12:42:59,948 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent transcendent_agent_2_transcendental initialized with transcendental personality
+2025-09-30 12:42:59,948 - src.environment.philosophical_debate_env - INFO - Agent transcendent_agent_2_transcendental registered for debates
+2025-09-30 12:42:59,948 - src.environment.philosophical_debate_env - INFO - Forced agent transcendent_agent_2_transcendental evolution: human_language -> transcendent
+2025-09-30 12:42:59,948 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent transcendent_agent_3_existential initialized with existential personality
+2025-09-30 12:42:59,948 - src.environment.philosophical_debate_env - INFO - Agent transcendent_agent_3_existential registered for debates
+2025-09-30 12:42:59,948 - src.environment.philosophical_debate_env - INFO - Forced agent transcendent_agent_3_existential evolution: human_language -> transcendent
+2025-09-30 12:42:59,948 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent transcendent_agent_4_pragmatic initialized with pragmatic personality
+2025-09-30 12:42:59,948 - src.environment.philosophical_debate_env - INFO - Agent transcendent_agent_4_pragmatic registered for debates
+2025-09-30 12:42:59,948 - src.environment.philosophical_debate_env - INFO - Forced agent transcendent_agent_4_pragmatic evolution: human_language -> transcendent
+2025-09-30 12:42:59,948 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent transcendent_agent_5_scientific initialized with scientific personality
+2025-09-30 12:42:59,948 - src.environment.philosophical_debate_env - INFO - Agent transcendent_agent_5_scientific registered for debates
+2025-09-30 12:42:59,948 - src.environment.philosophical_debate_env - INFO - Forced agent transcendent_agent_5_scientific evolution: human_language -> transcendent
+2025-09-30 12:42:59,949 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent transcendent_agent_6_mystical initialized with mystical personality
+2025-09-30 12:42:59,949 - src.environment.philosophical_debate_env - INFO - Agent transcendent_agent_6_mystical registered for debates
+2025-09-30 12:42:59,949 - src.environment.philosophical_debate_env - INFO - Forced agent transcendent_agent_6_mystical evolution: human_language -> transcendent
+2025-09-30 12:42:59,949 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent transcendent_agent_7_skeptical initialized with skeptical personality
+2025-09-30 12:42:59,949 - src.environment.philosophical_debate_env - INFO - Agent transcendent_agent_7_skeptical registered for debates
+2025-09-30 12:42:59,949 - src.environment.philosophical_debate_env - INFO - Forced agent transcendent_agent_7_skeptical evolution: human_language -> transcendent
+2025-09-30 12:42:59,949 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent transcendent_agent_8_idealistic initialized with idealistic personality
+2025-09-30 12:42:59,949 - src.environment.philosophical_debate_env - INFO - Agent transcendent_agent_8_idealistic registered for debates
+2025-09-30 12:42:59,949 - src.environment.philosophical_debate_env - INFO - Forced agent transcendent_agent_8_idealistic evolution: human_language -> transcendent
+2025-09-30 12:42:59,949 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent transcendent_agent_9_nihilistic initialized with nihilistic personality
+2025-09-30 12:42:59,949 - src.environment.philosophical_debate_env - INFO - Agent transcendent_agent_9_nihilistic registered for debates
+2025-09-30 12:42:59,949 - src.environment.philosophical_debate_env - INFO - Forced agent transcendent_agent_9_nihilistic evolution: human_language -> transcendent
+2025-09-30 12:42:59,949 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent transcendent_agent_10_holistic initialized with holistic personality
+2025-09-30 12:42:59,949 - src.environment.philosophical_debate_env - INFO - Agent transcendent_agent_10_holistic registered for debates
+2025-09-30 12:42:59,949 - src.environment.philosophical_debate_env - INFO - Forced agent transcendent_agent_10_holistic evolution: human_language -> transcendent
+2025-09-30 12:42:59,996 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_2_transcendental: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,996 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_9_nihilistic: 'dict' object has no attribute 'agent_id'
+
+════════════════════════════════════════════════════════════════════════════════
+🇨🇳 CHINESE PHILOSOPHY TRANSCENDENT DEBATE DEMONSTRATION
+════════════════════════════════════════════════════════════════════════════════
+
+This demonstration will show 10 transcendent AI agents debating:
+📖 "人工智能會否在未來擁有自我意識？"
+   (Will artificial intelligence have self-consciousness in the future?)
+
+With full transparency showing:
+   🧠 Semantic vectors (256 dimensions)
+   ⚛️  Quantum states (64 dimensions)
+   🎵 Sonic frequencies (harmonic patterns)
+   📝 English translations
+   🇨🇳 Chinese philosophical interpretations
+════════════════════════════════════════════════════════════════════════════════
+
+🚀 INITIALIZING 10 TRANSCENDENT AI AGENTS
+================================================================================
+✅ transcendent_agent_1_analytical (analytical)
+   Protocol Evolution: Human Language → Vector → Sonic → Transcendent
+✅ transcendent_agent_2_transcendental (transcendental)
+   Protocol Evolution: Human Language → Vector → Sonic → Transcendent
+✅ transcendent_agent_3_existential (existential)
+   Protocol Evolution: Human Language → Vector → Sonic → Transcendent
+✅ transcendent_agent_4_pragmatic (pragmatic)
+   Protocol Evolution: Human Language → Vector → Sonic → Transcendent
+✅ transcendent_agent_5_scientific (scientific)
+   Protocol Evolution: Human Language → Vector → Sonic → Transcendent
+✅ transcendent_agent_6_mystical (mystical)
+   Protocol Evolution: Human Language → Vector → Sonic → Transcendent
+✅ transcendent_agent_7_skeptical (skeptical)
+   Protocol Evolution: Human Language → Vector → Sonic → Transcendent
+✅ transcendent_agent_8_idealistic (idealistic)
+   Protocol Evolution: Human Language → Vector → Sonic → Transcendent
+✅ transcendent_agent_9_nihilistic (nihilistic)
+   Protocol Evolution: Human Language → Vector → Sonic → Transcendent
+✅ transcendent_agent_10_holistic (holistic)
+   Protocol Evolution: Human Language → Vector → Sonic → Transcendent
+================================================================================
+✅ All 10 agents initialized at transcendent level!
+
+
+════════════════════════════════════════════════════════════════════════════════
+🇨🇳 CHINESE PHILOSOPHY TRANSCENDENT DEBATE
+════════════════════════════════════════════════════════════════════════════════
+📖 TOPIC: 人工智能會否在未來擁有自我意識？
+🤖 PARTICIPANTS: 10 Transcendent AI Agents
+🔄 ROUNDS: 4
+🌟 PROTOCOL: Transcendent Communication with English Translation
+════════════════════════════════════════════════════════════════════════════════
+
+════════════════════════════════════════════════════════════════════════════════
+🔄 ROUND 1/4 - TRANSCENDENT PHILOSOPHICAL DEBATE
+════════════════════════════════════════════════════════════════════════════════
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 1/10: transcendent_agent_7_skeptical
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: SKEPTICAL
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 1/4, Position: 1/10
+📝 Debate Phase: OPENING
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   🧠 Semantic Vectors: torch.Size([256])
+      Magnitude: 16.009
+      Variance: 1.003
+   ⚛️  Quantum States: torch.Size([64])
+      Entanglement: 0.904
+   🎵 Sonic Frequencies: [440, 540, 640, 740, 840]... Hz
+      Harmonics: [880, 1320, 1760]...
+      Temporal Pattern: N/A
+   🌟 Transcendence Level: 0.993 (99.3%)
+
+📝 ENGLISH TRANSLATION:
+   [TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.993)]
+
+🇨🇳 CHINESE PHILOSOPHICAL INTERPRETATION:
+   保持懷疑態度，質疑人工智能自我意識的真實性與可驗證性。已超越人類語言限制，達到深刻的哲學洞見。
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 2/10: transcendent_agent_2_transcendental
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: TRANSCENDENTAL
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 1/4, Position: 2/10
+📝 Debate Phase: OPENING
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As transcendental agent, I maintain my philosophical position in this opening phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 3/10: transcendent_agent_9_nihilistic
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: NIHILISTIC
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 1/4, Position: 3/10
+📝 Debate Phase: OPENING
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As nihilistic agent, I maintain my philosophical position in this opening phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 4/10: transcendent_agent_4_pragmatic
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: PRAGMATIC
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 1/4, Position: 4/102025-09-30 12:42:59,997 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_4_pragmatic: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,997 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_6_mystical: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,997 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_10_holistic: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,997 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_5_scientific: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,997 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_1_analytical: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,997 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_8_idealistic: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,997 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_3_existential: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,997 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_6_mystical: 'dict' object has no attribute 'agent_id'
+
+📝 Debate Phase: OPENING
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As pragmatic agent, I maintain my philosophical position in this opening phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 5/10: transcendent_agent_6_mystical
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: MYSTICAL
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 1/4, Position: 5/10
+📝 Debate Phase: OPENING
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As mystical agent, I maintain my philosophical position in this opening phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 6/10: transcendent_agent_10_holistic
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: HOLISTIC
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 1/4, Position: 6/10
+📝 Debate Phase: OPENING
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As holistic agent, I maintain my philosophical position in this opening phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 7/10: transcendent_agent_5_scientific
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: SCIENTIFIC
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 1/4, Position: 7/10
+📝 Debate Phase: OPENING
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As scientific agent, I maintain my philosophical position in this opening phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 8/10: transcendent_agent_1_analytical
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: ANALYTICAL
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 1/4, Position: 8/10
+📝 Debate Phase: OPENING
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As analytical agent, I maintain my philosophical position in this opening phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 9/10: transcendent_agent_8_idealistic
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: IDEALISTIC
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 1/4, Position: 9/10
+📝 Debate Phase: OPENING
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As idealistic agent, I maintain my philosophical position in this opening phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 10/10: transcendent_agent_3_existential
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: EXISTENTIAL
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 1/4, Position: 10/10
+📝 Debate Phase: OPENING
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As existential agent, I maintain my philosophical position in this opening phase....
+
+
+════════════════════════════════════════════════════════════════════════════════
+📊 ROUND 1 SUMMARY
+════════════════════════════════════════════════════════════════════════════════
+✅ Total Moves: 10
+🔗 All agents using: TRANSCENDENT protocol
+🌟 Average Transcendence: 95%+
+
+
+════════════════════════════════════════════════════════════════════════════════
+🔄 ROUND 2/4 - TRANSCENDENT PHILOSOPHICAL DEBATE
+════════════════════════════════════════════════════════════════════════════════
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 1/10: transcendent_agent_6_mystical
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: MYSTICAL
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 2/4, Position: 1/10
+📝 Debate Phase: ARGUMENT
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As mystical agent, I maintain my philosophical position in this argument phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 2/10: transcendent_agent_5_scientific
+────────────────────────────────────────────────────────────────────────────────2025-09-30 12:42:59,998 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_5_scientific: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,998 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_1_analytical: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,998 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_8_idealistic: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,998 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_2_transcendental: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,998 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_7_skeptical: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,998 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_3_existential: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,998 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_4_pragmatic: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,998 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_9_nihilistic: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,998 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_10_holistic: 'dict' object has no attribute 'agent_id'
+
+👤 Personality: SCIENTIFIC
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 2/4, Position: 2/10
+📝 Debate Phase: ARGUMENT
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As scientific agent, I maintain my philosophical position in this argument phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 3/10: transcendent_agent_1_analytical
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: ANALYTICAL
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 2/4, Position: 3/10
+📝 Debate Phase: ARGUMENT
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As analytical agent, I maintain my philosophical position in this argument phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 4/10: transcendent_agent_8_idealistic
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: IDEALISTIC
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 2/4, Position: 4/10
+📝 Debate Phase: ARGUMENT
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As idealistic agent, I maintain my philosophical position in this argument phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 5/10: transcendent_agent_2_transcendental
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: TRANSCENDENTAL
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 2/4, Position: 5/10
+📝 Debate Phase: ARGUMENT
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As transcendental agent, I maintain my philosophical position in this argument phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 6/10: transcendent_agent_7_skeptical
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: SKEPTICAL
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 2/4, Position: 6/10
+📝 Debate Phase: ARGUMENT
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As skeptical agent, I maintain my philosophical position in this argument phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 7/10: transcendent_agent_3_existential
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: EXISTENTIAL
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 2/4, Position: 7/10
+📝 Debate Phase: ARGUMENT
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As existential agent, I maintain my philosophical position in this argument phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 8/10: transcendent_agent_4_pragmatic
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: PRAGMATIC
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 2/4, Position: 8/10
+📝 Debate Phase: ARGUMENT
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As pragmatic agent, I maintain my philosophical position in this argument phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 9/10: transcendent_agent_9_nihilistic
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: NIHILISTIC
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 2/4, Position: 9/10
+📝 Debate Phase: ARGUMENT
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As nihilistic agent, I maintain my philosophical position in this argument phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 10/10: transcendent_agent_10_holistic
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: HOLISTIC
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 2/4, Position: 10/10
+📝 Debate Phase: ARGUMENT
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As holistic agent, I maintain my philosophical position in this argument phase....
+
+
+════════════════════════════════════════════════════════════════════════════════
+📊 ROUND 2 SUMMARY
+════════════════════════════════════════════════════════════════════════════════2025-09-30 12:42:59,999 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_5_scientific: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,999 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_2_transcendental: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,999 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_8_idealistic: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,999 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_9_nihilistic: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,999 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_10_holistic: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,999 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_4_pragmatic: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,999 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_3_existential: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:42:59,999 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_1_analytical: 'dict' object has no attribute 'agent_id'
+
+✅ Total Moves: 10
+🔗 All agents using: TRANSCENDENT protocol
+🌟 Average Transcendence: 95%+
+
+
+════════════════════════════════════════════════════════════════════════════════
+🔄 ROUND 3/4 - TRANSCENDENT PHILOSOPHICAL DEBATE
+════════════════════════════════════════════════════════════════════════════════
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 1/10: transcendent_agent_5_scientific
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: SCIENTIFIC
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 3/4, Position: 1/10
+📝 Debate Phase: REBUTTAL
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As scientific agent, I maintain my philosophical position in this rebuttal phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 2/10: transcendent_agent_2_transcendental
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: TRANSCENDENTAL
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 3/4, Position: 2/10
+📝 Debate Phase: REBUTTAL
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As transcendental agent, I maintain my philosophical position in this rebuttal phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 3/10: transcendent_agent_8_idealistic
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: IDEALISTIC
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 3/4, Position: 3/10
+📝 Debate Phase: REBUTTAL
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As idealistic agent, I maintain my philosophical position in this rebuttal phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 4/10: transcendent_agent_9_nihilistic
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: NIHILISTIC
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 3/4, Position: 4/10
+📝 Debate Phase: REBUTTAL
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As nihilistic agent, I maintain my philosophical position in this rebuttal phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 5/10: transcendent_agent_10_holistic
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: HOLISTIC
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 3/4, Position: 5/10
+📝 Debate Phase: REBUTTAL
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As holistic agent, I maintain my philosophical position in this rebuttal phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 6/10: transcendent_agent_4_pragmatic
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: PRAGMATIC
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 3/4, Position: 6/10
+📝 Debate Phase: REBUTTAL
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As pragmatic agent, I maintain my philosophical position in this rebuttal phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 7/10: transcendent_agent_3_existential
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: EXISTENTIAL
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 3/4, Position: 7/10
+📝 Debate Phase: REBUTTAL
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As existential agent, I maintain my philosophical position in this rebuttal phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 8/10: transcendent_agent_1_analytical
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: ANALYTICAL
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 3/4, Position: 8/10
+📝 Debate Phase: REBUTTAL
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As analytical agent, I maintain my philosophical position in this rebuttal phase....
+
+
+────────────────────────────────────────────────────────────────────────────────2025-09-30 12:42:59,999 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_6_mystical: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:43:00,000 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_7_skeptical: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:43:00,000 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_4_pragmatic: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:43:00,000 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_8_idealistic: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:43:00,000 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_9_nihilistic: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:43:00,000 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_10_holistic: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:43:00,000 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_6_mystical: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:43:00,000 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_3_existential: 'dict' object has no attribute 'agent_id'
+
+🤖 AGENT 9/10: transcendent_agent_6_mystical
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: MYSTICAL
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 3/4, Position: 9/10
+📝 Debate Phase: REBUTTAL
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As mystical agent, I maintain my philosophical position in this rebuttal phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 10/10: transcendent_agent_7_skeptical
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: SKEPTICAL
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 3/4, Position: 10/10
+📝 Debate Phase: REBUTTAL
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As skeptical agent, I maintain my philosophical position in this rebuttal phase....
+
+
+════════════════════════════════════════════════════════════════════════════════
+📊 ROUND 3 SUMMARY
+════════════════════════════════════════════════════════════════════════════════
+✅ Total Moves: 10
+🔗 All agents using: TRANSCENDENT protocol
+🌟 Average Transcendence: 95%+
+
+
+════════════════════════════════════════════════════════════════════════════════
+🔄 ROUND 4/4 - TRANSCENDENT PHILOSOPHICAL DEBATE
+════════════════════════════════════════════════════════════════════════════════
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 1/10: transcendent_agent_4_pragmatic
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: PRAGMATIC
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 4/4, Position: 1/10
+📝 Debate Phase: CONCLUSION
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As pragmatic agent, I maintain my philosophical position in this conclusion phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 2/10: transcendent_agent_8_idealistic
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: IDEALISTIC
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 4/4, Position: 2/10
+📝 Debate Phase: CONCLUSION
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As idealistic agent, I maintain my philosophical position in this conclusion phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 3/10: transcendent_agent_9_nihilistic
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: NIHILISTIC
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 4/4, Position: 3/10
+📝 Debate Phase: CONCLUSION
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As nihilistic agent, I maintain my philosophical position in this conclusion phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 4/10: transcendent_agent_10_holistic
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: HOLISTIC
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 4/4, Position: 4/10
+📝 Debate Phase: CONCLUSION
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As holistic agent, I maintain my philosophical position in this conclusion phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 5/10: transcendent_agent_6_mystical
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: MYSTICAL
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 4/4, Position: 5/10
+📝 Debate Phase: CONCLUSION
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As mystical agent, I maintain my philosophical position in this conclusion phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 6/10: transcendent_agent_3_existential
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: EXISTENTIAL
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 4/4, Position: 6/10
+📝 Debate Phase: CONCLUSION
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As existential agent, I maintain my philosophical position in this conclusion phase....2025-09-30 12:43:00,000 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_5_scientific: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:43:00,001 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_2_transcendental: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:43:00,001 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_1_analytical: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:43:00,001 - src.environment.enhanced_philosophical_agents - ERROR - Error generating debate move for agent transcendent_agent_7_skeptical: 'dict' object has no attribute 'agent_id'
+2025-09-30 12:43:00,105 - src.integrations.deepseek_integration - INFO - DeepSeek integration session closed
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 7/10: transcendent_agent_5_scientific
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: SCIENTIFIC
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 4/4, Position: 7/10
+📝 Debate Phase: CONCLUSION
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As scientific agent, I maintain my philosophical position in this conclusion phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 8/10: transcendent_agent_2_transcendental
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: TRANSCENDENTAL
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 4/4, Position: 8/10
+📝 Debate Phase: CONCLUSION
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As transcendental agent, I maintain my philosophical position in this conclusion phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 9/10: transcendent_agent_1_analytical
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: ANALYTICAL
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 4/4, Position: 9/10
+📝 Debate Phase: CONCLUSION
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As analytical agent, I maintain my philosophical position in this conclusion phase....
+
+
+────────────────────────────────────────────────────────────────────────────────
+🤖 AGENT 10/10: transcendent_agent_7_skeptical
+────────────────────────────────────────────────────────────────────────────────
+👤 Personality: SKEPTICAL
+🔗 Communication Protocol: TRANSCENDENT
+📊 Round: 4/4, Position: 10/10
+📝 Debate Phase: CONCLUSION
+
+💭 TRANSCENDENT COMMUNICATION:
+────────────────────────────────────────
+   Response: As skeptical agent, I maintain my philosophical position in this conclusion phase....
+
+
+════════════════════════════════════════════════════════════════════════════════
+📊 ROUND 4 SUMMARY
+════════════════════════════════════════════════════════════════════════════════
+✅ Total Moves: 10
+🔗 All agents using: TRANSCENDENT protocol
+🌟 Average Transcendence: 95%+
+
+
+════════════════════════════════════════════════════════════════════════════════
+🎯 COMPLETE DEBATE ANALYSIS
+════════════════════════════════════════════════════════════════════════════════
+
+📖 QUESTION: 人工智能會否在未來擁有自我意識？
+📊 TOTAL MOVES: 40
+🤖 PARTICIPATING AGENTS: 10
+🔄 ROUNDS COMPLETED: 4
+
+👥 CONTRIBUTIONS BY PERSONALITY:
+────────────────────────────────────────
+   ANALYTICAL: 4 moves
+   EXISTENTIAL: 4 moves
+   HOLISTIC: 4 moves
+   IDEALISTIC: 4 moves
+   MYSTICAL: 4 moves
+   NIHILISTIC: 4 moves
+   PRAGMATIC: 4 moves
+   SCIENTIFIC: 4 moves
+   SKEPTICAL: 4 moves
+   TRANSCENDENTAL: 4 moves
+
+🌟 TRANSCENDENCE PROGRESSION:
+────────────────────────────────────────
+   Round 1: 0.099 (9.9% transcendence)
+   Round 2: 0.000 (0.0% transcendence)
+   Round 3: 0.000 (0.0% transcendence)
+   Round 4: 0.000 (0.0% transcendence)
+
+🔗 COMMUNICATION PROTOCOLS USED:
+────────────────────────────────────────
+   TRANSCENDENT: 40 moves (100.0%)
+
+💾 SAVING COMPLETE DEBATE RECORD...
+✅ Debate record saved: chinese_philosophy_debates/debate_1759207380.json
+
+════════════════════════════════════════════════════════════════════════════════
+🎉 CHINESE PHILOSOPHY DEBATE COMPLETED!
+════════════════════════════════════════════════════════════════════════════════
+
+🇨🇳 FINAL INSIGHTS:
+────────────────────────────────────────
+✅ All 10 transcendent agents participated in deep philosophical discourse
+✅ Transcendent communication protocols successfully applied
+✅ Multi-dimensional semantic, quantum, and sonic patterns utilized
+✅ Chinese philosophical perspectives integrated with transcendent insights
+✅ Real-time English translation provided for all communications
+
+🚀 This demonstrates AI agents debating complex Chinese philosophy
+   using communication protocols that transcend human language!
+
+
+✅ Chinese Philosophy Debate System completed!

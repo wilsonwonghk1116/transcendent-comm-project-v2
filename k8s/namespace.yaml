@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: transcendent-comm
+  labels:
+    name: transcendent-comm
+    app: transcendent-communication-system

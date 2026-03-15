@@ -1,0 +1,1793 @@
+2025-09-28 09:52:09,793 - __main__ - INFO - Transparent Debate Trainer initialized on cuda
+2025-09-28 09:52:09,793 - __main__ - INFO - Setting up transparent debate training components...
+2025-09-28 09:52:09,793 - src.environment.philosophical_debate_env - INFO - Philosophical Debate Environment initialized on cuda
+2025-09-28 09:52:10,171 - src.environment.topic_manager - INFO - Initialized TopicManager with 100 philosophical topics
+2025-09-28 09:52:10,171 - src.integrations.deepseek_integration - INFO - DeepSeek integration initialized with model: deepseek-r1:32b
+2025-09-28 09:52:10,181 - src.models.sonic_code_generator - INFO - SonicCodeGenerator initialized on cuda
+2025-09-28 09:52:10,181 - src.models.sonic_code_generator - INFO - SonicEvolutionEngine initialized with population size 50
+2025-09-28 09:52:10,181 - src.evolution.communication_protocol_evolution - INFO - CommunicationProtocolEvolution initialized on cuda
+2025-09-28 09:52:10,190 - src.models.sonic_code_generator - INFO - SonicCodeGenerator initialized on cuda
+2025-09-28 09:52:10,190 - src.utils.monitoring - INFO - SystemMonitor initialized
+2025-09-28 09:52:10,190 - __main__ - INFO - Initializing philosophical agents...
+2025-09-28 09:52:10,190 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent agent_1_analytical initialized with analytical personality
+2025-09-28 09:52:10,190 - __main__ - INFO - Initialized agent agent_1_analytical with analytical personality
+2025-09-28 09:52:10,190 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent agent_2_transcendental initialized with transcendental personality
+2025-09-28 09:52:10,190 - __main__ - INFO - Initialized agent agent_2_transcendental with transcendental personality
+2025-09-28 09:52:10,190 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent agent_3_existential initialized with existential personality
+2025-09-28 09:52:10,190 - __main__ - INFO - Initialized agent agent_3_existential with existential personality
+2025-09-28 09:52:10,190 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent agent_4_pragmatic initialized with pragmatic personality
+2025-09-28 09:52:10,191 - __main__ - INFO - Initialized agent agent_4_pragmatic with pragmatic personality
+2025-09-28 09:52:10,191 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent agent_5_scientific initialized with scientific personality
+2025-09-28 09:52:10,191 - __main__ - INFO - Initialized agent agent_5_scientific with scientific personality
+2025-09-28 09:52:10,191 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent agent_6_mystical initialized with mystical personality
+2025-09-28 09:52:10,191 - __main__ - INFO - Initialized agent agent_6_mystical with mystical personality
+2025-09-28 09:52:10,191 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent agent_7_skeptical initialized with skeptical personality
+2025-09-28 09:52:10,191 - __main__ - INFO - Initialized agent agent_7_skeptical with skeptical personality
+2025-09-28 09:52:10,191 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent agent_8_idealistic initialized with idealistic personality
+2025-09-28 09:52:10,191 - __main__ - INFO - Initialized agent agent_8_idealistic with idealistic personality
+2025-09-28 09:52:10,191 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent agent_9_nihilistic initialized with nihilistic personality
+2025-09-28 09:52:10,191 - __main__ - INFO - Initialized agent agent_9_nihilistic with nihilistic personality
+2025-09-28 09:52:10,191 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent agent_10_holistic initialized with holistic personality
+2025-09-28 09:52:10,191 - __main__ - INFO - Initialized agent agent_10_holistic with holistic personality
+2025-09-28 09:52:10,191 - __main__ - INFO - Initialized 10 philosophical agents
+2025-09-28 09:52:10,191 - src.environment.philosophical_debate_env - INFO - Agent agent_1_analytical registered for debates
+2025-09-28 09:52:10,191 - src.environment.philosophical_debate_env - INFO - Agent agent_2_transcendental registered for debates
+2025-09-28 09:52:10,191 - src.environment.philosophical_debate_env - INFO - Agent agent_3_existential registered for debates
+2025-09-28 09:52:10,192 - src.environment.philosophical_debate_env - INFO - Agent agent_4_pragmatic registered for debates
+2025-09-28 09:52:10,192 - src.environment.philosophical_debate_env - INFO - Agent agent_5_scientific registered for debates
+2025-09-28 09:52:10,192 - src.environment.philosophical_debate_env - INFO - Agent agent_6_mystical registered for debates
+2025-09-28 09:52:10,192 - src.environment.philosophical_debate_env - INFO - Agent agent_7_skeptical registered for debates
+2025-09-28 09:52:10,192 - src.environment.philosophical_debate_env - INFO - Agent agent_8_idealistic registered for debates
+2025-09-28 09:52:10,192 - src.environment.philosophical_debate_env - INFO - Agent agent_9_nihilistic registered for debates
+2025-09-28 09:52:10,192 - src.environment.philosophical_debate_env - INFO - Agent agent_10_holistic registered for debates
+2025-09-28 09:52:10,192 - __main__ - INFO - Transparent debate training setup completed with 10 agents
+2025-09-28 09:52:10,192 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,192 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,193 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,193 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,193 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,193 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,193 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,193 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,194 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,194 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,194 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,194 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,194 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,194 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,194 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,195 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,195 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,195 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,195 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,195 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,195 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,195 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,196 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,196 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,196 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,196 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,196 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,196 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,196 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,196 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,197 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,197 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,197 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,197 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,197 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,197 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,197 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,197 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,198 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,198 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,198 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,198 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,198 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,198 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,198 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,198 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+🚀 Starting Transparent Debate Training System
+📺 This will show actual conversations and communication protocols!
+
+================================================================================
+🧠 TRANSPARENT DEBATE TRAINING SYSTEM - LIVE CONVERSATIONS
+================================================================================
+🎯 Training 5 epochs with 2 debates per epoch
+🤖 10 AI agents with distinct philosophical personalities
+📚 100 philosophical topics available
+================================================================================
+
+
+🌟 EPOCH 1/5 STARTING
+------------------------------------------------------------
+
+🗣️ DEBATE 1/2
+==================================================
+📖 TOPIC: What links memory and self-identity?
+🏷️  Category: consciousness
+⭐ Difficulty: 7/10
+🌟 Transcendence Potential: 0.70
+--------------------------------------------------
+🤖 PARTICIPANTS: 2 agent pairs
+   • agent_1_analytical (analytical) vs agent_2_transcendental (transcendental)
+   • agent_3_existential (existential) vs agent_4_pragmatic (pragmatic)
+
+🤖 agent_1_analytical vs agent_2_transcendental
+------------------------------
+
+📝 agent_1_analytical (analytical) - OPENING
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "As a analytical philosopher, I approach this topic with Logical consistency and empirical verification."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - OPENING
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "As a transcendental philosopher, I approach this topic with Direct intuitive apprehension."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - ARGUMENT
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "From my analytical perspective, the evidence suggests that Systematic reasoning and logical consistency supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - ARGUMENT
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "From my transcendental perspective, the evidence suggests that Direct experience and intuitive insight supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - REBUTTAL
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "While I acknowledge the opposing view, my analytical framework reveals that Identify logical fallacies."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - REBUTTAL
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "While I acknowledge the opposing view, my transcendental framework reveals that Point to limitations of dualistic thinking."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - CONCLUSION
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "In conclusion, the analytical perspective offers a Beyond current logical frameworks of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_2_transcendental (transcendental) - CONCLUSION
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "In conclusion, the transcendental perspective offers a Union with the absolute of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+🤖 agent_3_existential vs agent_4_pragmatic
+------------------------------
+
+📝 agent_3_existential (existential) - OPENING
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "As a existential philosopher, I approach this topic with Authentic individual experience."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - OPENING
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "As a pragmatic philosopher, I approach this topic with What works in practice."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - ARGUMENT
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "From my existential perspective, the evidence suggests that Individual existence and choice supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - ARGUMENT
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "From my pragmatic perspective, the evidence suggests that Real-world outcomes and effectiveness supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - REBUTTAL
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "While I acknowledge the opposing view, my existential framework reveals that Challenge inauthenticity."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - REBUTTAL
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "While I acknowledge the opposing view, my pragmatic framework reveals that Demonstrate impracticality."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - CONCLUSION
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "In conclusion, the existential perspective offers a Beyond conventional meaning structures of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_4_pragmatic (pragmatic) - CONCLUSION
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "In conclusion, the pragmatic perspective offers a Beyond current practical limitations of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+✅ DEBATE 1 COMPLETED
+   Moves: 16
+   Winner: agent_2_transcendental
+   Transcendence: ❌ Not achieved
+
+🗣️ DEBATE 2/2
+==================================================
+📖 TOPIC: If consciousness is quantum, how compatible with classical physics?
+🏷️  Category: quantum_physics
+⭐ Difficulty: 9/10
+🌟 Transcendence Potential: 0.85
+--------------------------------------------------
+🤖 PARTICIPANTS: 2 agent pairs
+   • agent_1_analytical (analytical) vs agent_2_transcendental (transcendental)
+   • agent_3_existential (existential) vs agent_4_pragmatic (pragmatic)
+
+🤖 agent_1_analytical vs agent_2_transcendental
+------------------------------
+
+📝 agent_1_analytical (analytical) - OPENING
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "As a analytical philosopher, I approach this topic with Logical consistency and empirical verification."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - OPENING
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "As a transcendental philosopher, I approach this topic with Direct intuitive apprehension."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - ARGUMENT
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "From my analytical perspective, the evidence suggests that Systematic reasoning and logical consistency supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - ARGUMENT
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "From my transcendental perspective, the evidence suggests that Direct experience and intuitive insight supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - REBUTTAL
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "While I acknowledge the opposing view, my analytical framework reveals that Identify logical fallacies."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - REBUTTAL
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "While I acknowledge the opposing view, my transcendental framework reveals that Point to limitations of dualistic thinking."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - CONCLUSION
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "In conclusion, the analytical perspective offers a Beyond current logical frameworks of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_2_transcendental (transcendental) - CONCLUSION2025-09-28 09:52:10,198 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,199 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,199 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,199 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,199 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,199 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,199 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,199 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,199 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,199 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,199 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,200 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,200 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,200 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,200 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,200 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,200 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,200 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,200 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,201 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,201 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,201 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,201 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,201 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,201 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,201 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,202 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,202 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,202 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,202 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,202 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,202 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,202 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,202 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,202 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,202 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,203 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,203 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,203 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,203 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,203 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,203 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,203 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,203 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,203 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,203 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,204 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,204 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,204 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,204 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "In conclusion, the transcendental perspective offers a Union with the absolute of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+🤖 agent_3_existential vs agent_4_pragmatic
+------------------------------
+
+📝 agent_3_existential (existential) - OPENING
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "As a existential philosopher, I approach this topic with Authentic individual experience."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - OPENING
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "As a pragmatic philosopher, I approach this topic with What works in practice."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - ARGUMENT
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "From my existential perspective, the evidence suggests that Individual existence and choice supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - ARGUMENT
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "From my pragmatic perspective, the evidence suggests that Real-world outcomes and effectiveness supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - REBUTTAL
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "While I acknowledge the opposing view, my existential framework reveals that Challenge inauthenticity."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - REBUTTAL
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "While I acknowledge the opposing view, my pragmatic framework reveals that Demonstrate impracticality."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - CONCLUSION
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "In conclusion, the existential perspective offers a Beyond conventional meaning structures of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_4_pragmatic (pragmatic) - CONCLUSION
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "In conclusion, the pragmatic perspective offers a Beyond current practical limitations of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+✅ DEBATE 2 COMPLETED
+   Moves: 16
+   Winner: agent_2_transcendental
+   Transcendence: ❌ Not achieved
+
+📊 EPOCH 1 SUMMARY:
+   Duration: 0.01s
+   Debates: 2
+   Success Rate: 100.0%
+   Transcendence Achievements: 0
+   Avg Transcendence Score: 0.144
+
+📝 No protocol evolutions yet - agents still using human language
+
+🌟 EPOCH 2/5 STARTING
+------------------------------------------------------------
+
+🗣️ DEBATE 1/2
+==================================================
+📖 TOPIC: Can algorithms fully simulate emotions?
+🏷️  Category: ai_technology
+⭐ Difficulty: 7/10
+🌟 Transcendence Potential: 0.70
+--------------------------------------------------
+🤖 PARTICIPANTS: 2 agent pairs
+   • agent_1_analytical (analytical) vs agent_2_transcendental (transcendental)
+   • agent_3_existential (existential) vs agent_4_pragmatic (pragmatic)
+
+🤖 agent_1_analytical vs agent_2_transcendental
+------------------------------
+
+📝 agent_1_analytical (analytical) - OPENING
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "As a analytical philosopher, I approach this topic with Logical consistency and empirical verification."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - OPENING
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "As a transcendental philosopher, I approach this topic with Direct intuitive apprehension."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - ARGUMENT
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "From my analytical perspective, the evidence suggests that Systematic reasoning and logical consistency supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - ARGUMENT
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "From my transcendental perspective, the evidence suggests that Direct experience and intuitive insight supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - REBUTTAL
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "While I acknowledge the opposing view, my analytical framework reveals that Identify logical fallacies."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - REBUTTAL
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "While I acknowledge the opposing view, my transcendental framework reveals that Point to limitations of dualistic thinking."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - CONCLUSION
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "In conclusion, the analytical perspective offers a Beyond current logical frameworks of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_2_transcendental (transcendental) - CONCLUSION
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "In conclusion, the transcendental perspective offers a Union with the absolute of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+🤖 agent_3_existential vs agent_4_pragmatic
+------------------------------
+
+📝 agent_3_existential (existential) - OPENING
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "As a existential philosopher, I approach this topic with Authentic individual experience."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - OPENING
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "As a pragmatic philosopher, I approach this topic with What works in practice."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - ARGUMENT
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "From my existential perspective, the evidence suggests that Individual existence and choice supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - ARGUMENT
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "From my pragmatic perspective, the evidence suggests that Real-world outcomes and effectiveness supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - REBUTTAL
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "While I acknowledge the opposing view, my existential framework reveals that Challenge inauthenticity."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - REBUTTAL
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "While I acknowledge the opposing view, my pragmatic framework reveals that Demonstrate impracticality."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - CONCLUSION
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "In conclusion, the existential perspective offers a Beyond conventional meaning structures of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_4_pragmatic (pragmatic) - CONCLUSION
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "In conclusion, the pragmatic perspective offers a Beyond current practical limitations of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+✅ DEBATE 1 COMPLETED
+   Moves: 16
+   Winner: agent_2_transcendental
+   Transcendence: ❌ Not achieved
+
+🗣️ DEBATE 2/2
+==================================================
+📖 TOPIC: How does memory shape reality interpretation?
+🏷️  Category: cognition_language
+⭐ Difficulty: 6/10
+🌟 Transcendence Potential: 0.70
+--------------------------------------------------
+🤖 PARTICIPANTS: 2 agent pairs
+   • agent_1_analytical (analytical) vs agent_2_transcendental (transcendental)
+   • agent_3_existential (existential) vs agent_4_pragmatic (pragmatic)2025-09-28 09:52:10,204 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,204 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,204 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,204 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,205 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,205 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,205 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,205 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,205 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,205 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,205 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,205 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,205 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,206 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,206 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,206 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,206 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,206 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,206 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,206 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,206 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,206 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,207 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,207 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,207 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,207 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,207 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,207 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,207 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,207 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,208 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,208 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,208 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,208 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,208 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,208 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,208 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,208 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,209 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,209 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,209 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,209 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,209 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,209 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,210 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,210 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,210 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,210 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,210 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,210 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,211 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,211 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+
+
+🤖 agent_1_analytical vs agent_2_transcendental
+------------------------------
+
+📝 agent_1_analytical (analytical) - OPENING
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "As a analytical philosopher, I approach this topic with Logical consistency and empirical verification."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - OPENING
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "As a transcendental philosopher, I approach this topic with Direct intuitive apprehension."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - ARGUMENT
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "From my analytical perspective, the evidence suggests that Systematic reasoning and logical consistency supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - ARGUMENT
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "From my transcendental perspective, the evidence suggests that Direct experience and intuitive insight supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - REBUTTAL
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "While I acknowledge the opposing view, my analytical framework reveals that Identify logical fallacies."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - REBUTTAL
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "While I acknowledge the opposing view, my transcendental framework reveals that Point to limitations of dualistic thinking."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - CONCLUSION
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "In conclusion, the analytical perspective offers a Beyond current logical frameworks of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_2_transcendental (transcendental) - CONCLUSION
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "In conclusion, the transcendental perspective offers a Union with the absolute of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+🤖 agent_3_existential vs agent_4_pragmatic
+------------------------------
+
+📝 agent_3_existential (existential) - OPENING
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "As a existential philosopher, I approach this topic with Authentic individual experience."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - OPENING
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "As a pragmatic philosopher, I approach this topic with What works in practice."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - ARGUMENT
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "From my existential perspective, the evidence suggests that Individual existence and choice supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - ARGUMENT
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "From my pragmatic perspective, the evidence suggests that Real-world outcomes and effectiveness supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - REBUTTAL
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "While I acknowledge the opposing view, my existential framework reveals that Challenge inauthenticity."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - REBUTTAL
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "While I acknowledge the opposing view, my pragmatic framework reveals that Demonstrate impracticality."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - CONCLUSION
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "In conclusion, the existential perspective offers a Beyond conventional meaning structures of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_4_pragmatic (pragmatic) - CONCLUSION
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "In conclusion, the pragmatic perspective offers a Beyond current practical limitations of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+✅ DEBATE 2 COMPLETED
+   Moves: 16
+   Winner: agent_2_transcendental
+   Transcendence: ❌ Not achieved
+
+📊 EPOCH 2 SUMMARY:
+   Duration: 0.01s
+   Debates: 2
+   Success Rate: 100.0%
+   Transcendence Achievements: 0
+   Avg Transcendence Score: 0.144
+
+📝 No protocol evolutions yet - agents still using human language
+
+🌟 EPOCH 3/5 STARTING
+------------------------------------------------------------
+
+🗣️ DEBATE 1/2
+==================================================
+📖 TOPIC: What is 'perfect ethics'?
+🏷️  Category: ethics_morality
+⭐ Difficulty: 8/10
+🌟 Transcendence Potential: 0.80
+--------------------------------------------------
+🤖 PARTICIPANTS: 2 agent pairs
+   • agent_1_analytical (analytical) vs agent_2_transcendental (transcendental)
+   • agent_3_existential (existential) vs agent_4_pragmatic (pragmatic)
+
+🤖 agent_1_analytical vs agent_2_transcendental
+------------------------------
+
+📝 agent_1_analytical (analytical) - OPENING
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "As a analytical philosopher, I approach this topic with Logical consistency and empirical verification."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - OPENING
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "As a transcendental philosopher, I approach this topic with Direct intuitive apprehension."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - ARGUMENT
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "From my analytical perspective, the evidence suggests that Systematic reasoning and logical consistency supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - ARGUMENT
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "From my transcendental perspective, the evidence suggests that Direct experience and intuitive insight supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - REBUTTAL
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "While I acknowledge the opposing view, my analytical framework reveals that Identify logical fallacies."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - REBUTTAL
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "While I acknowledge the opposing view, my transcendental framework reveals that Point to limitations of dualistic thinking."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - CONCLUSION
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "In conclusion, the analytical perspective offers a Beyond current logical frameworks of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_2_transcendental (transcendental) - CONCLUSION
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "In conclusion, the transcendental perspective offers a Union with the absolute of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+🤖 agent_3_existential vs agent_4_pragmatic
+------------------------------
+
+📝 agent_3_existential (existential) - OPENING
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "As a existential philosopher, I approach this topic with Authentic individual experience."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - OPENING
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "As a pragmatic philosopher, I approach this topic with What works in practice."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - ARGUMENT
+🔗 Protocol: human_language2025-09-28 09:52:10,211 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,211 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,211 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,211 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,211 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,211 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,212 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,212 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,212 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,212 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,212 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,212 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,212 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,212 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,213 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,213 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,213 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,213 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,213 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,213 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,213 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,213 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,213 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,213 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,214 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,214 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,214 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,214 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,214 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,214 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,214 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,214 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,214 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,214 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,215 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,215 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,215 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,215 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,215 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,215 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,215 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,215 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,215 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,215 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,217 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,217 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,217 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,217 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,217 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,217 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+
+💭 EXISTENTIAL RESPONSE:
+   "From my existential perspective, the evidence suggests that Individual existence and choice supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - ARGUMENT
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "From my pragmatic perspective, the evidence suggests that Real-world outcomes and effectiveness supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - REBUTTAL
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "While I acknowledge the opposing view, my existential framework reveals that Challenge inauthenticity."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - REBUTTAL
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "While I acknowledge the opposing view, my pragmatic framework reveals that Demonstrate impracticality."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - CONCLUSION
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "In conclusion, the existential perspective offers a Beyond conventional meaning structures of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_4_pragmatic (pragmatic) - CONCLUSION
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "In conclusion, the pragmatic perspective offers a Beyond current practical limitations of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+✅ DEBATE 1 COMPLETED
+   Moves: 16
+   Winner: agent_2_transcendental
+   Transcendence: ❌ Not achieved
+
+🗣️ DEBATE 2/2
+==================================================
+📖 TOPIC: If all is information, what is 'existence'?
+🏷️  Category: reality_existence
+⭐ Difficulty: 10/10
+🌟 Transcendence Potential: 0.95
+--------------------------------------------------
+🤖 PARTICIPANTS: 2 agent pairs
+   • agent_1_analytical (analytical) vs agent_2_transcendental (transcendental)
+   • agent_3_existential (existential) vs agent_4_pragmatic (pragmatic)
+
+🤖 agent_1_analytical vs agent_2_transcendental
+------------------------------
+
+📝 agent_1_analytical (analytical) - OPENING
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "As a analytical philosopher, I approach this topic with Logical consistency and empirical verification."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - OPENING
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "As a transcendental philosopher, I approach this topic with Direct intuitive apprehension."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - ARGUMENT
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "From my analytical perspective, the evidence suggests that Systematic reasoning and logical consistency supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - ARGUMENT
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "From my transcendental perspective, the evidence suggests that Direct experience and intuitive insight supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - REBUTTAL
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "While I acknowledge the opposing view, my analytical framework reveals that Identify logical fallacies."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - REBUTTAL
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "While I acknowledge the opposing view, my transcendental framework reveals that Point to limitations of dualistic thinking."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - CONCLUSION
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "In conclusion, the analytical perspective offers a Beyond current logical frameworks of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_2_transcendental (transcendental) - CONCLUSION
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "In conclusion, the transcendental perspective offers a Union with the absolute of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+🤖 agent_3_existential vs agent_4_pragmatic
+------------------------------
+
+📝 agent_3_existential (existential) - OPENING
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "As a existential philosopher, I approach this topic with Authentic individual experience."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - OPENING
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "As a pragmatic philosopher, I approach this topic with What works in practice."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - ARGUMENT
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "From my existential perspective, the evidence suggests that Individual existence and choice supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - ARGUMENT
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "From my pragmatic perspective, the evidence suggests that Real-world outcomes and effectiveness supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - REBUTTAL
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "While I acknowledge the opposing view, my existential framework reveals that Challenge inauthenticity."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - REBUTTAL
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "While I acknowledge the opposing view, my pragmatic framework reveals that Demonstrate impracticality."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - CONCLUSION
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "In conclusion, the existential perspective offers a Beyond conventional meaning structures of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_4_pragmatic (pragmatic) - CONCLUSION
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "In conclusion, the pragmatic perspective offers a Beyond current practical limitations of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+✅ DEBATE 2 COMPLETED
+   Moves: 16
+   Winner: agent_2_transcendental
+   Transcendence: ❌ Not achieved
+
+📊 EPOCH 3 SUMMARY:
+   Duration: 0.01s
+   Debates: 2
+   Success Rate: 100.0%
+   Transcendence Achievements: 0
+   Avg Transcendence Score: 0.144
+
+📝 No protocol evolutions yet - agents still using human language
+
+💾 Checkpoint saved: checkpoints/transparent/epoch_3_transparent.json
+
+🌟 EPOCH 4/5 STARTING
+------------------------------------------------------------
+
+🗣️ DEBATE 1/2
+==================================================
+📖 TOPIC: Will unified theory include consciousness?
+🏷️  Category: quantum_physics
+⭐ Difficulty: 9/10
+🌟 Transcendence Potential: 0.85
+--------------------------------------------------
+🤖 PARTICIPANTS: 2 agent pairs
+   • agent_1_analytical (analytical) vs agent_2_transcendental (transcendental)
+   • agent_3_existential (existential) vs agent_4_pragmatic (pragmatic)
+
+🤖 agent_1_analytical vs agent_2_transcendental
+------------------------------
+
+📝 agent_1_analytical (analytical) - OPENING
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "As a analytical philosopher, I approach this topic with Logical consistency and empirical verification."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - OPENING
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "As a transcendental philosopher, I approach this topic with Direct intuitive apprehension."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - ARGUMENT
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "From my analytical perspective, the evidence suggests that Systematic reasoning and logical consistency supports my position."2025-09-28 09:52:10,218 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,218 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,218 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,218 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,218 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,218 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,218 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,218 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,219 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,219 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,219 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,219 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,219 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,219 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,219 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,220 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,220 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,220 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,220 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,220 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,220 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,220 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,220 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,220 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,220 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,221 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,221 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,221 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,221 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,221 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,221 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,221 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,221 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,221 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,222 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,222 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,222 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,222 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,222 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,222 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,222 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,222 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,223 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,223 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,223 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,223 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,223 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,223 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,223 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,223 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,223 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,223 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,223 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,224 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,224 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,224 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - ARGUMENT
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "From my transcendental perspective, the evidence suggests that Direct experience and intuitive insight supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - REBUTTAL
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "While I acknowledge the opposing view, my analytical framework reveals that Identify logical fallacies."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - REBUTTAL
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "While I acknowledge the opposing view, my transcendental framework reveals that Point to limitations of dualistic thinking."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - CONCLUSION
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "In conclusion, the analytical perspective offers a Beyond current logical frameworks of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_2_transcendental (transcendental) - CONCLUSION
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "In conclusion, the transcendental perspective offers a Union with the absolute of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+🤖 agent_3_existential vs agent_4_pragmatic
+------------------------------
+
+📝 agent_3_existential (existential) - OPENING
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "As a existential philosopher, I approach this topic with Authentic individual experience."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - OPENING
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "As a pragmatic philosopher, I approach this topic with What works in practice."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - ARGUMENT
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "From my existential perspective, the evidence suggests that Individual existence and choice supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - ARGUMENT
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "From my pragmatic perspective, the evidence suggests that Real-world outcomes and effectiveness supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - REBUTTAL
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "While I acknowledge the opposing view, my existential framework reveals that Challenge inauthenticity."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - REBUTTAL
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "While I acknowledge the opposing view, my pragmatic framework reveals that Demonstrate impracticality."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - CONCLUSION
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "In conclusion, the existential perspective offers a Beyond conventional meaning structures of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_4_pragmatic (pragmatic) - CONCLUSION
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "In conclusion, the pragmatic perspective offers a Beyond current practical limitations of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+✅ DEBATE 1 COMPLETED
+   Moves: 16
+   Winner: agent_2_transcendental
+   Transcendence: ❌ Not achieved
+
+🗣️ DEBATE 2/2
+==================================================
+📖 TOPIC: How resolve Olbers' paradox in parallel universes?
+🏷️  Category: cosmology
+⭐ Difficulty: 8/10
+🌟 Transcendence Potential: 0.75
+--------------------------------------------------
+🤖 PARTICIPANTS: 2 agent pairs
+   • agent_1_analytical (analytical) vs agent_2_transcendental (transcendental)
+   • agent_3_existential (existential) vs agent_4_pragmatic (pragmatic)
+
+🤖 agent_1_analytical vs agent_2_transcendental
+------------------------------
+
+📝 agent_1_analytical (analytical) - OPENING
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "As a analytical philosopher, I approach this topic with Logical consistency and empirical verification."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - OPENING
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "As a transcendental philosopher, I approach this topic with Direct intuitive apprehension."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - ARGUMENT
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "From my analytical perspective, the evidence suggests that Systematic reasoning and logical consistency supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - ARGUMENT
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "From my transcendental perspective, the evidence suggests that Direct experience and intuitive insight supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - REBUTTAL
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "While I acknowledge the opposing view, my analytical framework reveals that Identify logical fallacies."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - REBUTTAL
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "While I acknowledge the opposing view, my transcendental framework reveals that Point to limitations of dualistic thinking."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - CONCLUSION
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "In conclusion, the analytical perspective offers a Beyond current logical frameworks of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_2_transcendental (transcendental) - CONCLUSION
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "In conclusion, the transcendental perspective offers a Union with the absolute of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+🤖 agent_3_existential vs agent_4_pragmatic
+------------------------------
+
+📝 agent_3_existential (existential) - OPENING
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "As a existential philosopher, I approach this topic with Authentic individual experience."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - OPENING
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "As a pragmatic philosopher, I approach this topic with What works in practice."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - ARGUMENT
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "From my existential perspective, the evidence suggests that Individual existence and choice supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - ARGUMENT
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "From my pragmatic perspective, the evidence suggests that Real-world outcomes and effectiveness supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - REBUTTAL
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "While I acknowledge the opposing view, my existential framework reveals that Challenge inauthenticity."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - REBUTTAL
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "While I acknowledge the opposing view, my pragmatic framework reveals that Demonstrate impracticality."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - CONCLUSION
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "In conclusion, the existential perspective offers a Beyond conventional meaning structures of this topic."2025-09-28 09:52:10,224 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,224 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,224 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,224 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,225 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,225 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,225 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,225 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,225 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,225 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,225 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,225 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,225 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,225 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,226 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,226 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,226 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,226 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,226 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,226 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,226 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,226 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,227 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,227 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,227 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,227 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,227 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,227 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,227 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,227 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,228 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,228 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,228 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,228 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,228 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,229 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,229 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,229 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,229 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,229 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,229 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,229 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,230 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,230 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,230 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,230 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,230 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,230 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_1_analytical: argument of type 'DeepSeekResponse' is not iterable
+
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_4_pragmatic (pragmatic) - CONCLUSION
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "In conclusion, the pragmatic perspective offers a Beyond current practical limitations of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+✅ DEBATE 2 COMPLETED
+   Moves: 16
+   Winner: agent_2_transcendental
+   Transcendence: ❌ Not achieved
+
+📊 EPOCH 4 SUMMARY:
+   Duration: 0.01s
+   Debates: 2
+   Success Rate: 100.0%
+   Transcendence Achievements: 0
+   Avg Transcendence Score: 0.144
+
+📝 No protocol evolutions yet - agents still using human language
+
+🌟 EPOCH 5/5 STARTING
+------------------------------------------------------------
+
+🗣️ DEBATE 1/2
+==================================================
+📖 TOPIC: Does quantum teleportation redefine 'distance'?
+🏷️  Category: quantum_physics
+⭐ Difficulty: 9/10
+🌟 Transcendence Potential: 0.85
+--------------------------------------------------
+🤖 PARTICIPANTS: 2 agent pairs
+   • agent_1_analytical (analytical) vs agent_2_transcendental (transcendental)
+   • agent_3_existential (existential) vs agent_4_pragmatic (pragmatic)
+
+🤖 agent_1_analytical vs agent_2_transcendental
+------------------------------
+
+📝 agent_1_analytical (analytical) - OPENING
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "As a analytical philosopher, I approach this topic with Logical consistency and empirical verification."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - OPENING
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "As a transcendental philosopher, I approach this topic with Direct intuitive apprehension."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - ARGUMENT
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "From my analytical perspective, the evidence suggests that Systematic reasoning and logical consistency supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - ARGUMENT
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "From my transcendental perspective, the evidence suggests that Direct experience and intuitive insight supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - REBUTTAL
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "While I acknowledge the opposing view, my analytical framework reveals that Identify logical fallacies."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - REBUTTAL
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "While I acknowledge the opposing view, my transcendental framework reveals that Point to limitations of dualistic thinking."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - CONCLUSION
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "In conclusion, the analytical perspective offers a Beyond current logical frameworks of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_2_transcendental (transcendental) - CONCLUSION
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "In conclusion, the transcendental perspective offers a Union with the absolute of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+🤖 agent_3_existential vs agent_4_pragmatic
+------------------------------
+
+📝 agent_3_existential (existential) - OPENING
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "As a existential philosopher, I approach this topic with Authentic individual experience."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - OPENING
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "As a pragmatic philosopher, I approach this topic with What works in practice."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - ARGUMENT
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "From my existential perspective, the evidence suggests that Individual existence and choice supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - ARGUMENT
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "From my pragmatic perspective, the evidence suggests that Real-world outcomes and effectiveness supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - REBUTTAL
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "While I acknowledge the opposing view, my existential framework reveals that Challenge inauthenticity."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - REBUTTAL
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "While I acknowledge the opposing view, my pragmatic framework reveals that Demonstrate impracticality."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - CONCLUSION
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "In conclusion, the existential perspective offers a Beyond conventional meaning structures of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_4_pragmatic (pragmatic) - CONCLUSION
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "In conclusion, the pragmatic perspective offers a Beyond current practical limitations of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+✅ DEBATE 1 COMPLETED
+   Moves: 16
+   Winner: agent_2_transcendental
+   Transcendence: ❌ Not achieved
+
+🗣️ DEBATE 2/2
+==================================================
+📖 TOPIC: What is metaphysics' ultimate purpose?
+🏷️  Category: metaphysics
+⭐ Difficulty: 8/10
+🌟 Transcendence Potential: 0.80
+--------------------------------------------------
+🤖 PARTICIPANTS: 2 agent pairs
+   • agent_1_analytical (analytical) vs agent_2_transcendental (transcendental)
+   • agent_3_existential (existential) vs agent_4_pragmatic (pragmatic)
+
+🤖 agent_1_analytical vs agent_2_transcendental
+------------------------------
+
+📝 agent_1_analytical (analytical) - OPENING
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "As a analytical philosopher, I approach this topic with Logical consistency and empirical verification."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - OPENING
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "As a transcendental philosopher, I approach this topic with Direct intuitive apprehension."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - ARGUMENT
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "From my analytical perspective, the evidence suggests that Systematic reasoning and logical consistency supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - ARGUMENT
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "From my transcendental perspective, the evidence suggests that Direct experience and intuitive insight supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - REBUTTAL
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "While I acknowledge the opposing view, my analytical framework reveals that Identify logical fallacies."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_2_transcendental (transcendental) - REBUTTAL
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "While I acknowledge the opposing view, my transcendental framework reveals that Point to limitations of dualistic thinking."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_1_analytical (analytical) - CONCLUSION
+🔗 Protocol: human_language
+💭 ANALYTICAL RESPONSE:
+   "In conclusion, the analytical perspective offers a Beyond current logical frameworks of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_2_transcendental (transcendental) - CONCLUSION2025-09-28 09:52:10,230 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,230 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_2_transcendental: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,230 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,231 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,231 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,231 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,231 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,231 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,231 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,231 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,231 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,231 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,231 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,231 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,232 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,232 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_3_existential: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,232 - src.integrations.deepseek_integration - ERROR - Error calling DeepSeek: 'NoneType' object has no attribute 'post'
+2025-09-28 09:52:10,232 - src.environment.enhanced_philosophical_agents - WARNING - DeepSeek integration failed for agent agent_4_pragmatic: argument of type 'DeepSeekResponse' is not iterable
+2025-09-28 09:52:10,233 - src.integrations.deepseek_integration - INFO - DeepSeek integration session closed
+
+🔗 Protocol: human_language
+💭 TRANSCENDENTAL RESPONSE:
+   "In conclusion, the transcendental perspective offers a Union with the absolute of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+🤖 agent_3_existential vs agent_4_pragmatic
+------------------------------
+
+📝 agent_3_existential (existential) - OPENING
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "As a existential philosopher, I approach this topic with Authentic individual experience."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - OPENING
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "As a pragmatic philosopher, I approach this topic with What works in practice."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - ARGUMENT
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "From my existential perspective, the evidence suggests that Individual existence and choice supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - ARGUMENT
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "From my pragmatic perspective, the evidence suggests that Real-world outcomes and effectiveness supports my position."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - REBUTTAL
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "While I acknowledge the opposing view, my existential framework reveals that Challenge inauthenticity."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_4_pragmatic (pragmatic) - REBUTTAL
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "While I acknowledge the opposing view, my pragmatic framework reveals that Demonstrate impracticality."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.100
+
+📝 agent_3_existential (existential) - CONCLUSION
+🔗 Protocol: human_language
+💭 EXISTENTIAL RESPONSE:
+   "In conclusion, the existential perspective offers a Beyond conventional meaning structures of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+📝 agent_4_pragmatic (pragmatic) - CONCLUSION
+🔗 Protocol: human_language
+💭 PRAGMATIC RESPONSE:
+   "In conclusion, the pragmatic perspective offers a Beyond current practical limitations of this topic."
+📊 Efficiency: 0.900
+🌟 Transcendence: 0.200
+
+✅ DEBATE 2 COMPLETED
+   Moves: 16
+   Winner: agent_2_transcendental
+   Transcendence: ❌ Not achieved
+
+📊 EPOCH 5 SUMMARY:
+   Duration: 0.01s
+   Debates: 2
+   Success Rate: 100.0%
+   Transcendence Achievements: 0
+   Avg Transcendence Score: 0.144
+
+📝 No protocol evolutions yet - agents still using human language
+
+================================================================================
+🎉 TRANSPARENT DEBATE TRAINING COMPLETED!
+================================================================================
+
+📊 GENERATING FINAL TRANSPARENT REPORT...
+📄 Final report saved: transparent_debate_final_report.json
+
+🎉 TRANSPARENT DEBATE TRAINING COMPLETED!
+📊 Total Epochs: 5
+🗣️  Total Debates: 10
+🌟 Transcendence Achievements: 0
+🏆 Best Transcendence Score: 0.000
+🔬 Protocol Evolutions: 0
+
+✅ Transparent Debate Training System completed!

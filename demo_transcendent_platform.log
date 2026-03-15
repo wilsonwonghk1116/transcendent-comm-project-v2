@@ -1,0 +1,502 @@
+2025-09-30 12:38:36,569 - __main__ - INFO - Transcendent Communication Platform initialized on cuda
+2025-09-30 12:38:36,569 - __main__ - INFO - Setting up transcendent communication platform...
+2025-09-30 12:38:36,569 - src.environment.philosophical_debate_env - INFO - Philosophical Debate Environment initialized on cuda
+2025-09-30 12:38:36,903 - src.environment.topic_manager - INFO - Initialized TopicManager with 100 philosophical topics
+2025-09-30 12:38:36,903 - src.integrations.deepseek_integration - INFO - DeepSeek integration initialized with model: deepseek-r1:32b
+2025-09-30 12:38:36,913 - src.models.sonic_code_generator - INFO - SonicCodeGenerator initialized on cuda
+2025-09-30 12:38:36,913 - __main__ - INFO - Transcendent Protocol Translator initialized
+2025-09-30 12:38:36,913 - src.utils.monitoring - INFO - SystemMonitor initialized
+2025-09-30 12:38:36,913 - __main__ - INFO - Initializing transcendent communication agents...
+2025-09-30 12:38:36,913 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent transcendent_agent_1_analytical initialized with analytical personality
+2025-09-30 12:38:36,913 - __main__ - INFO - Initialized transcendent agent transcendent_agent_1_analytical with analytical personality
+2025-09-30 12:38:36,913 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent transcendent_agent_2_transcendental initialized with transcendental personality
+2025-09-30 12:38:36,913 - __main__ - INFO - Initialized transcendent agent transcendent_agent_2_transcendental with transcendental personality
+2025-09-30 12:38:36,913 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent transcendent_agent_3_existential initialized with existential personality
+2025-09-30 12:38:36,913 - __main__ - INFO - Initialized transcendent agent transcendent_agent_3_existential with existential personality
+2025-09-30 12:38:36,913 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent transcendent_agent_4_pragmatic initialized with pragmatic personality
+2025-09-30 12:38:36,914 - __main__ - INFO - Initialized transcendent agent transcendent_agent_4_pragmatic with pragmatic personality
+2025-09-30 12:38:36,914 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent transcendent_agent_5_scientific initialized with scientific personality
+2025-09-30 12:38:36,914 - __main__ - INFO - Initialized transcendent agent transcendent_agent_5_scientific with scientific personality
+2025-09-30 12:38:36,914 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent transcendent_agent_6_mystical initialized with mystical personality
+2025-09-30 12:38:36,914 - __main__ - INFO - Initialized transcendent agent transcendent_agent_6_mystical with mystical personality
+2025-09-30 12:38:36,914 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent transcendent_agent_7_skeptical initialized with skeptical personality
+2025-09-30 12:38:36,914 - __main__ - INFO - Initialized transcendent agent transcendent_agent_7_skeptical with skeptical personality
+2025-09-30 12:38:36,914 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent transcendent_agent_8_idealistic initialized with idealistic personality
+2025-09-30 12:38:36,914 - __main__ - INFO - Initialized transcendent agent transcendent_agent_8_idealistic with idealistic personality
+2025-09-30 12:38:36,914 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent transcendent_agent_9_nihilistic initialized with nihilistic personality
+2025-09-30 12:38:36,914 - __main__ - INFO - Initialized transcendent agent transcendent_agent_9_nihilistic with nihilistic personality
+2025-09-30 12:38:36,914 - src.environment.enhanced_philosophical_agents - INFO - Enhanced Philosophical Agent transcendent_agent_10_holistic initialized with holistic personality
+2025-09-30 12:38:36,914 - __main__ - INFO - Initialized transcendent agent transcendent_agent_10_holistic with holistic personality
+2025-09-30 12:38:36,914 - __main__ - INFO - Initialized 10 transcendent communication agents
+2025-09-30 12:38:36,914 - src.environment.philosophical_debate_env - INFO - Agent transcendent_agent_1_analytical registered for debates
+2025-09-30 12:38:36,914 - src.environment.philosophical_debate_env - INFO - Forced agent transcendent_agent_1_analytical evolution: human_language -> transcendent
+2025-09-30 12:38:36,914 - src.environment.philosophical_debate_env - INFO - Agent transcendent_agent_2_transcendental registered for debates
+2025-09-30 12:38:36,914 - src.environment.philosophical_debate_env - INFO - Forced agent transcendent_agent_2_transcendental evolution: human_language -> transcendent
+2025-09-30 12:38:36,914 - src.environment.philosophical_debate_env - INFO - Agent transcendent_agent_3_existential registered for debates
+2025-09-30 12:38:36,914 - src.environment.philosophical_debate_env - INFO - Forced agent transcendent_agent_3_existential evolution: human_language -> transcendent
+2025-09-30 12:38:36,914 - src.environment.philosophical_debate_env - INFO - Agent transcendent_agent_4_pragmatic registered for debates
+2025-09-30 12:38:36,915 - src.environment.philosophical_debate_env - INFO - Forced agent transcendent_agent_4_pragmatic evolution: human_language -> transcendent
+2025-09-30 12:38:36,915 - src.environment.philosophical_debate_env - INFO - Agent transcendent_agent_5_scientific registered for debates
+2025-09-30 12:38:36,915 - src.environment.philosophical_debate_env - INFO - Forced agent transcendent_agent_5_scientific evolution: human_language -> transcendent
+2025-09-30 12:38:36,915 - src.environment.philosophical_debate_env - INFO - Agent transcendent_agent_6_mystical registered for debates
+2025-09-30 12:38:36,915 - src.environment.philosophical_debate_env - INFO - Forced agent transcendent_agent_6_mystical evolution: human_language -> transcendent
+2025-09-30 12:38:36,915 - src.environment.philosophical_debate_env - INFO - Agent transcendent_agent_7_skeptical registered for debates
+2025-09-30 12:38:36,915 - src.environment.philosophical_debate_env - INFO - Forced agent transcendent_agent_7_skeptical evolution: human_language -> transcendent
+2025-09-30 12:38:36,915 - src.environment.philosophical_debate_env - INFO - Agent transcendent_agent_8_idealistic registered for debates
+2025-09-30 12:38:36,915 - src.environment.philosophical_debate_env - INFO - Forced agent transcendent_agent_8_idealistic evolution: human_language -> transcendent
+2025-09-30 12:38:36,915 - src.environment.philosophical_debate_env - INFO - Agent transcendent_agent_9_nihilistic registered for debates
+2025-09-30 12:38:36,915 - src.environment.philosophical_debate_env - INFO - Forced agent transcendent_agent_9_nihilistic evolution: human_language -> transcendent
+2025-09-30 12:38:36,915 - src.environment.philosophical_debate_env - INFO - Agent transcendent_agent_10_holistic registered for debates
+2025-09-30 12:38:36,915 - src.environment.philosophical_debate_env - INFO - Forced agent transcendent_agent_10_holistic evolution: human_language -> transcendent
+2025-09-30 12:38:36,915 - __main__ - INFO - Transcendent communication platform setup completed with 10 agents
+🚀 Starting Transcendent Communication Platform
+🌟 AI agents will debate using evolved transcendent protocols
+📝 All communication will be translated back to English
+
+📚 Available philosophical topics: 100
+Selecting a random topic for transcendent debate...
+
+================================================================================
+🌟 TRANSCENDENT COMMUNICATION DEBATE PLATFORM
+================================================================================
+📖 TOPIC: If final truth exists, how recognize it?
+🏷️  Category: metaphysics
+⭐ Difficulty: 9/10
+🌟 Transcendence Potential: 0.90
+================================================================================
+🤖 TRANSCENDENT AGENTS PARTICIPATING:
+   1. transcendent_agent_6_mystical (mystical) - Protocol: transcendent
+   2. transcendent_agent_3_existential (existential) - Protocol: transcendent
+   3. transcendent_agent_10_holistic (holistic) - Protocol: transcendent
+   4. transcendent_agent_9_nihilistic (nihilistic) - Protocol: transcendent
+   5. transcendent_agent_8_idealistic (idealistic) - Protocol: transcendent
+   6. transcendent_agent_2_transcendental (transcendental) - Protocol: transcendent
+   7. transcendent_agent_1_analytical (analytical) - Protocol: transcendent
+   8. transcendent_agent_7_skeptical (skeptical) - Protocol: transcendent
+   9. transcendent_agent_4_pragmatic (pragmatic) - Protocol: transcendent
+   10. transcendent_agent_5_scientific (scientific) - Protocol: transcendent
+================================================================================
+
+🔄 ROUND 1/3
+------------------------------------------------------------
+
+🤖 transcendent_agent_6_mystical (mystical)
+🔗 Protocol: transcendent
+💭 MYSTICAL TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.989
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.989)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.989
+
+🤖 transcendent_agent_3_existential (existential)
+🔗 Protocol: transcendent
+💭 EXISTENTIAL TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.925
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.925)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.925
+
+🤖 transcendent_agent_10_holistic (holistic)
+🔗 Protocol: transcendent
+💭 HOLISTIC TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.955
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.955)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.955
+
+🤖 transcendent_agent_9_nihilistic (nihilistic)
+🔗 Protocol: transcendent
+💭 NIHILISTIC TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.972
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.972)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.972
+
+🤖 transcendent_agent_8_idealistic (idealistic)
+🔗 Protocol: transcendent
+💭 IDEALISTIC TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.968
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.968)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.968
+
+🤖 transcendent_agent_2_transcendental (transcendental)
+🔗 Protocol: transcendent
+💭 TRANSCENDENTAL TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.913
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.913)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.913
+
+🤖 transcendent_agent_1_analytical (analytical)
+🔗 Protocol: transcendent
+💭 ANALYTICAL TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.906
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.906)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.906
+
+🤖 transcendent_agent_7_skeptical (skeptical)
+🔗 Protocol: transcendent
+💭 SKEPTICAL TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.946
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.946)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.946
+
+🤖 transcendent_agent_4_pragmatic (pragmatic)
+🔗 Protocol: transcendent
+💭 PRAGMATIC TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.998
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.998)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.998
+
+🤖 transcendent_agent_5_scientific (scientific)
+🔗 Protocol: transcendent
+💭 SCIENTIFIC TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.949
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.949)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.949
+
+📊 ROUND 1 SUMMARY:
+   🔗 Protocols Used: {'transcendent': 10}
+   📈 Avg Efficiency: 1.000
+   🌟 Avg Transcendence: 0.952
+   🏆 Best Performer: transcendent_agent_4_pragmatic (Transcendence: 0.998)
+
+🔄 ROUND 2/3
+------------------------------------------------------------
+
+🤖 transcendent_agent_6_mystical (mystical)
+🔗 Protocol: transcendent
+💭 MYSTICAL TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 1.000
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: deep philosophical truth in entangled multiplicity with harmonic vibration (transcendence: 1.000)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 1.000
+
+🤖 transcendent_agent_3_existential (existential)
+🔗 Protocol: transcendent
+💭 EXISTENTIAL TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.933
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.933)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.933
+
+🤖 transcendent_agent_10_holistic (holistic)
+🔗 Protocol: transcendent
+💭 HOLISTIC TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.934
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.934)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.934
+
+🤖 transcendent_agent_9_nihilistic (nihilistic)
+🔗 Protocol: transcendent
+💭 NIHILISTIC TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.962
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.962)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.962
+
+🤖 transcendent_agent_8_idealistic (idealistic)
+🔗 Protocol: transcendent
+💭 IDEALISTIC TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.952
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.952)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.952
+
+🤖 transcendent_agent_2_transcendental (transcendental)
+🔗 Protocol: transcendent
+💭 TRANSCENDENTAL TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.954
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.954)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.954
+
+🤖 transcendent_agent_1_analytical (analytical)
+🔗 Protocol: transcendent
+💭 ANALYTICAL TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.974
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.974)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.974
+
+🤖 transcendent_agent_7_skeptical (skeptical)
+🔗 Protocol: transcendent
+💭 SKEPTICAL TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.979
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.979)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.979
+
+🤖 transcendent_agent_4_pragmatic (pragmatic)
+🔗 Protocol: transcendent
+💭 PRAGMATIC TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.978
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.978)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.978
+
+🤖 transcendent_agent_5_scientific (scientific)
+🔗 Protocol: transcendent
+💭 SCIENTIFIC TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.969
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.969)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.969
+
+📊 ROUND 2 SUMMARY:
+   🔗 Protocols Used: {'transcendent': 10}
+   📈 Avg Efficiency: 1.000
+   🌟 Avg Transcendence: 0.964
+   🏆 Best Performer: transcendent_agent_6_mystical (Transcendence: 1.000)
+
+🔄 ROUND 3/3
+------------------------------------------------------------
+
+🤖 transcendent_agent_6_mystical (mystical)
+🔗 Protocol: transcendent
+💭 MYSTICAL TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.952
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.952)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.952
+
+🤖 transcendent_agent_3_existential (existential)
+🔗 Protocol: transcendent
+💭 EXISTENTIAL TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.933
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.933)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.933
+
+🤖 transcendent_agent_10_holistic (holistic)
+🔗 Protocol: transcendent
+💭 HOLISTIC TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.985
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.985)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.985
+
+🤖 transcendent_agent_9_nihilistic (nihilistic)
+🔗 Protocol: transcendent
+💭 NIHILISTIC TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.986
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: deep philosophical truth in entangled multiplicity with harmonic vibration (transcendence: 0.986)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.986
+
+🤖 transcendent_agent_8_idealistic (idealistic)
+🔗 Protocol: transcendent
+💭 IDEALISTIC TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.905
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.905)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.905
+
+🤖 transcendent_agent_2_transcendental (transcendental)
+🔗 Protocol: transcendent
+💭 TRANSCENDENTAL TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.970
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.970)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.970
+
+🤖 transcendent_agent_1_analytical (analytical)
+🔗 Protocol: transcendent
+💭 ANALYTICAL TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.957
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.957)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.957
+
+🤖 transcendent_agent_7_skeptical (skeptical)
+🔗 Protocol: transcendent
+💭 SKEPTICAL TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.904
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.904)]"2025-09-30 12:38:37,193 - src.integrations.deepseek_integration - INFO - DeepSeek integration session closed
+
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.904
+
+🤖 transcendent_agent_4_pragmatic (pragmatic)
+🔗 Protocol: transcendent
+💭 PRAGMATIC TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.962
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.962)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.962
+
+🤖 transcendent_agent_5_scientific (scientific)
+🔗 Protocol: transcendent
+💭 SCIENTIFIC TRANSCENDENT COMMUNICATION:
+   🌟 Transcendence Level: 0.910
+   🧠 Semantic Vectors: torch.Size([256])
+   ⚛️  Quantum States: torch.Size([64])
+   🎵 Frequencies: [440, 540, 640, 740, 840]...
+📝 ENGLISH TRANSLATION:
+   "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.910)]"
+📊 Efficiency: 1.000
+🌟 Transcendence: 0.910
+
+📊 ROUND 3 SUMMARY:
+   🔗 Protocols Used: {'transcendent': 10}
+   📈 Avg Efficiency: 1.000
+   🌟 Avg Transcendence: 0.946
+   🏆 Best Performer: transcendent_agent_9_nihilistic (Transcendence: 0.986)
+
+🎯 TRANSCENDENT DEBATE ANALYSIS
+============================================================
+📊 TOTAL MOVES: 30
+📈 AVERAGE EFFICIENCY: 1.000
+🌟 AVERAGE TRANSCENDENCE: 0.954
+🏆 MAXIMUM TRANSCENDENCE: 1.000
+
+🔗 PROTOCOL USAGE:
+   transcendent: 30 moves, avg transcendence: 0.954
+
+🤖 AGENT PERFORMANCE:
+   transcendent_agent_6_mystical (mystical): 3 moves, avg: 0.980, max: 1.000
+   transcendent_agent_4_pragmatic (pragmatic): 3 moves, avg: 0.979, max: 0.998
+   transcendent_agent_9_nihilistic (nihilistic): 3 moves, avg: 0.973, max: 0.986
+   transcendent_agent_10_holistic (holistic): 3 moves, avg: 0.958, max: 0.985
+   transcendent_agent_2_transcendental (transcendental): 3 moves, avg: 0.946, max: 0.970
+   transcendent_agent_1_analytical (analytical): 3 moves, avg: 0.946, max: 0.974
+   transcendent_agent_7_skeptical (skeptical): 3 moves, avg: 0.943, max: 0.979
+   transcendent_agent_5_scientific (scientific): 3 moves, avg: 0.942, max: 0.969
+   transcendent_agent_8_idealistic (idealistic): 3 moves, avg: 0.942, max: 0.968
+   transcendent_agent_3_existential (existential): 3 moves, avg: 0.930, max: 0.933
+
+📝 TRANSLATION SUMMARY:
+   Total Translations: 30
+
+💭 SAMPLE TRANSLATIONS:
+   1. transcendent_agent_2_transcendental: [TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.970)]
+   2. transcendent_agent_1_analytical: [TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.957)]
+   3. transcendent_agent_7_skeptical: [TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.904)]
+   4. transcendent_agent_4_pragmatic: [TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.962)]
+   5. transcendent_agent_5_scientific: [TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.910)]
+
+💾 Debate analysis saved: transcendent_debates/debate_93_1759207117.json
+
+✅ Transcendent Communication Platform completed!

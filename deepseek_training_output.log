@@ -1,0 +1,65 @@
+2025-09-27 19:35:32,048 - configs.hardware_config - INFO - Hardware Config: 80 CPUs, 1 GPUs, Ray: 40 CPUs, 1 GPUs
+2025-09-27 19:35:32,049 - configs.training_config - INFO - Training configuration initialized
+2025-09-27 19:35:32,049 - src.integrations.deepseek_integration - INFO - DeepSeek integration initialized with model: deepseek-r1:32b
+2025-09-27 19:35:32,049 - src.utils.monitoring - INFO - SystemMonitor initialized
+2025-09-27 19:35:32,049 - __main__ - INFO - DeepSeek Enhanced Trainer initialized
+2025-09-27 19:35:32,049 - __main__ - INFO - Setting up models with DeepSeek integration...
+2025-09-27 19:35:32,392 - src.environment.topic_manager - INFO - Initialized TopicManager with 100 philosophical topics
+2025-09-27 19:35:46,685 - src.models.advanced_encoder - INFO - Advanced Transcendent Encoder initialized with 16 layers, 16 heads, 8192 FF dim
+2025-09-27 19:36:01,358 - src.models.advanced_encoder - INFO - Advanced Transcendent Decoder initialized with 16 layers, 16 heads, 8192 FF dim
+2025-09-27 19:36:03,418 - __main__ - INFO - Models setup completed with 10 DeepSeek-enhanced agents
+2025-09-27 19:36:03,418 - __main__ - INFO - Starting DeepSeek-guided training for 30 epochs...
+2025-09-27 19:36:04,060 - __main__ - WARNING - Error evaluating topic 94: shape '[1, 1, 2048]' is invalid for input of size 32768
+2025-09-27 19:36:04,061 - __main__ - WARNING - Error evaluating topic 4: shape '[1, 1, 2048]' is invalid for input of size 32768
+2025-09-27 19:36:04,062 - __main__ - WARNING - Error evaluating topic 18: shape '[1, 1, 2048]' is invalid for input of size 32768
+2025-09-27 19:36:04,063 - __main__ - WARNING - Error evaluating topic 42: shape '[1, 1, 2048]' is invalid for input of size 32768
+2025-09-27 19:36:04,064 - __main__ - WARNING - Error evaluating topic 19: shape '[1, 1, 2048]' is invalid for input of size 32768
+2025-09-27 19:36:04,067 - __main__ - ERROR - DeepSeek training failed: shape '[1, 1, 2048]' is invalid for input of size 32768
+Traceback (most recent call last):
+  File "/home/w1/Project/DAO/transcendent-comm-project/deepseek_training.py", line 424, in <module>
+    asyncio.run(main())
+  File "/home/w1/anaconda3/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/home/w1/anaconda3/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/anaconda3/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/w1/Project/DAO/transcendent-comm-project/deepseek_training.py", line 408, in main
+    await trainer.train_with_deepseek_guidance(num_epochs=30)
+  File "/home/w1/Project/DAO/transcendent-comm-project/deepseek_training.py", line 230, in train_with_deepseek_guidance
+    train_metrics = await self.train_neural_networks(epoch, epoch_evaluations)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/Project/DAO/transcendent-comm-project/deepseek_training.py", line 285, in train_neural_networks
+    protocol, fidelity, transcendence = self.encoder(concept_embedding)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/anaconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/anaconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/Project/DAO/transcendent-comm-project/src/models/advanced_encoder.py", line 212, in forward
+    x = block(x)
+        ^^^^^^^^
+  File "/home/w1/anaconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/anaconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/Project/DAO/transcendent-comm-project/src/models/advanced_encoder.py", line 103, in forward
+    attn_output = self.attention(x)
+                  ^^^^^^^^^^^^^^^^^
+  File "/home/w1/anaconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/anaconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/w1/Project/DAO/transcendent-comm-project/src/models/advanced_encoder.py", line 59, in forward
+    attn_output = attn_output.transpose(1, 2).contiguous().view(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: shape '[1, 1, 2048]' is invalid for input of size 32768

@@ -1,0 +1,50 @@
+# Hardware Configuration for Transcendent Communication Evolution
+# Optimized for RTX 3090 + 2x Xeon (80 cores total)
+
+hardware:
+  gpu:
+    device: "cuda:0"
+    memory_limit_gb: 20  # Stay under 24GB VRAM limit
+    precision: "float16"  # Mixed precision training
+    batch_size: 256
+    num_workers: 16
+    
+  cpu:
+    total_cores: 80
+    environment_simulation: 40
+    genetic_algorithm: 20
+    data_processing: 10
+    monitoring: 10
+    ray_num_cpus: 80
+    
+  memory:
+    system_ram_gb: 64
+    buffer_size_gb: 8
+    cache_size_gb: 4
+
+ray:
+  head_node:
+    host: "localhost"
+    port: 6379
+    dashboard_port: 8265
+    
+  worker_nodes:
+    count: 2
+    cpus_per_worker: 40
+    gpus_per_worker: 1
+    
+  resources:
+    custom_resources:
+      transcendent_encoder: 1
+      transcendent_decoder: 1
+      debate_environment: 10
+      genetic_processor: 20
+
+monitoring:
+  gpu_utilization_threshold: 0.95
+  cpu_utilization_threshold: 0.90
+  memory_utilization_threshold: 0.85
+  temperature_threshold: 85  # Celsius
+  
+  log_interval: 10  # seconds
+  checkpoint_interval: 1000  # training steps

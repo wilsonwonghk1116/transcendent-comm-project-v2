@@ -1,0 +1,332 @@
+{
+  "topic_id": 36,
+  "total_moves": 30,
+  "protocol_usage": {
+    "transcendent": 30
+  },
+  "agent_performance": {
+    "transcendent_agent_10_holistic": {
+      "moves": 3,
+      "total_transcendence": 2.8120925629752835,
+      "protocols_used": [
+        "transcendent"
+      ],
+      "avg_transcendence": 0.9373641876584279
+    },
+    "transcendent_agent_7_skeptical": {
+      "moves": 3,
+      "total_transcendence": 2.8551922330345265,
+      "protocols_used": [
+        "transcendent"
+      ],
+      "avg_transcendence": 0.9517307443448422
+    },
+    "transcendent_agent_8_idealistic": {
+      "moves": 3,
+      "total_transcendence": 2.87792615230677,
+      "protocols_used": [
+        "transcendent"
+      ],
+      "avg_transcendence": 0.95930871743559
+    },
+    "transcendent_agent_9_nihilistic": {
+      "moves": 3,
+      "total_transcendence": 2.788428938085118,
+      "protocols_used": [
+        "transcendent"
+      ],
+      "avg_transcendence": 0.9294763126950394
+    },
+    "transcendent_agent_2_transcendental": {
+      "moves": 3,
+      "total_transcendence": 2.7922325484665644,
+      "protocols_used": [
+        "transcendent"
+      ],
+      "avg_transcendence": 0.9307441828221882
+    },
+    "transcendent_agent_4_pragmatic": {
+      "moves": 3,
+      "total_transcendence": 2.975116082776953,
+      "protocols_used": [
+        "transcendent"
+      ],
+      "avg_transcendence": 0.9917053609256511
+    },
+    "transcendent_agent_3_existential": {
+      "moves": 3,
+      "total_transcendence": 2.8248775392560113,
+      "protocols_used": [
+        "transcendent"
+      ],
+      "avg_transcendence": 0.9416258464186704
+    },
+    "transcendent_agent_1_analytical": {
+      "moves": 3,
+      "total_transcendence": 2.778473902822731,
+      "protocols_used": [
+        "transcendent"
+      ],
+      "avg_transcendence": 0.9261579676075771
+    },
+    "transcendent_agent_6_mystical": {
+      "moves": 3,
+      "total_transcendence": 2.843749012878772,
+      "protocols_used": [
+        "transcendent"
+      ],
+      "avg_transcendence": 0.9479163376262574
+    },
+    "transcendent_agent_5_scientific": {
+      "moves": 3,
+      "total_transcendence": 2.8582377970373636,
+      "protocols_used": [
+        "transcendent"
+      ],
+      "avg_transcendence": 0.9527459323457879
+    }
+  },
+  "translation_history": [
+    {
+      "agent_id": "transcendent_agent_10_holistic",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([ 1.7172e+00, -6.6715e-01, -1.2848e-01, -4.0446e-01, -3.4254e-01,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.924)]",
+      "transcendence_score": 0.9237272032732408,
+      "timestamp": 1759025107.3302758
+    },
+    {
+      "agent_id": "transcendent_agent_7_skeptical",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([ 7.7193e-01, -1.0095e+00,  1.4682e+00, -4.3782e-01,  1.9017e+00,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.982)]",
+      "transcendence_score": 0.9817451648735427,
+      "timestamp": 1759025107.4259953
+    },
+    {
+      "agent_id": "transcendent_agent_8_idealistic",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([ 2.1142e+00,  7.9256e-01,  1.4842e-01,  3.8305e-01, -1.3631e+00,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.933)]",
+      "transcendence_score": 0.9332861447126238,
+      "timestamp": 1759025107.4322891
+    },
+    {
+      "agent_id": "transcendent_agent_9_nihilistic",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([ 3.4800e-01, -9.8167e-01,  2.7347e-01, -4.6567e-01,  1.0195e-01,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.931)]",
+      "transcendence_score": 0.9311327052885952,
+      "timestamp": 1759025107.4381652
+    },
+    {
+      "agent_id": "transcendent_agent_2_transcendental",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([-2.4154e-01, -5.3716e-03,  2.7820e-01, -1.7569e+00, -1.3515e+00,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.937)]",
+      "transcendence_score": 0.9370019277481788,
+      "timestamp": 1759025107.4441314
+    },
+    {
+      "agent_id": "transcendent_agent_4_pragmatic",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([-1.2362e+00,  5.3302e-01,  9.8760e-01, -8.2035e-01, -7.7652e-01,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 1.000)]",
+      "transcendence_score": 0.9996596493790941,
+      "timestamp": 1759025107.4499357
+    },
+    {
+      "agent_id": "transcendent_agent_3_existential",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([ 1.3867e-01, -5.1427e-01, -1.7298e-01,  2.3108e-01, -2.5341e-01,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.949)]",
+      "transcendence_score": 0.9490421015898568,
+      "timestamp": 1759025107.455938
+    },
+    {
+      "agent_id": "transcendent_agent_1_analytical",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([ 2.0406e+00,  1.3214e+00, -5.5414e-01,  2.4791e-01,  1.3043e+00,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.962)]",
+      "transcendence_score": 0.9622693195011636,
+      "timestamp": 1759025107.4624863
+    },
+    {
+      "agent_id": "transcendent_agent_6_mystical",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([-1.4527,  0.2572, -0.9046,  0.0167, -1.3481, -0.3874, -0.3317, -0.7428,...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.921)]",
+      "transcendence_score": 0.9206418381988324,
+      "timestamp": 1759025107.4686656
+    },
+    {
+      "agent_id": "transcendent_agent_5_scientific",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([-1.2315,  2.1789,  0.4123,  0.3546, -1.3511, -0.6355, -2.8592,  0.3801,...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.993)]",
+      "transcendence_score": 0.9933807208685945,
+      "timestamp": 1759025107.4751303
+    },
+    {
+      "agent_id": "transcendent_agent_10_holistic",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([ 0.4039,  0.3588,  0.8109,  0.7949,  1.4806, -0.8626, -0.3052,  0.4337,...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.975)]",
+      "transcendence_score": 0.9746972631832929,
+      "timestamp": 1759025107.4818196
+    },
+    {
+      "agent_id": "transcendent_agent_7_skeptical",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([-2.2766e+00,  1.0630e+00,  9.4795e-01,  6.3314e-01, -4.1960e-01,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.969)]",
+      "transcendence_score": 0.9691760525526317,
+      "timestamp": 1759025107.4874456
+    },
+    {
+      "agent_id": "transcendent_agent_8_idealistic",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([-0.6650, -0.6648, -0.8488, -0.2781,  0.0701, -1.8427,  0.2092, -0.2267,...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.964)]",
+      "transcendence_score": 0.9638593146154311,
+      "timestamp": 1759025107.4940884
+    },
+    {
+      "agent_id": "transcendent_agent_9_nihilistic",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([ 0.4708, -0.5553, -1.7692,  1.3592, -0.7482,  0.9357,  0.8390,  0.8960,...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.917)]",
+      "transcendence_score": 0.9172133802435858,
+      "timestamp": 1759025107.5001445
+    },
+    {
+      "agent_id": "transcendent_agent_2_transcendental",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([ 7.1924e-01, -1.3452e+00, -7.9518e-01,  4.3700e-01,  1.4783e+00,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.944)]",
+      "transcendence_score": 0.9437731229391394,
+      "timestamp": 1759025107.5059214
+    },
+    {
+      "agent_id": "transcendent_agent_4_pragmatic",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([-3.2228e-04, -9.0960e-02, -9.2714e-01,  1.3162e-01, -6.2134e-01,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.988)]",
+      "transcendence_score": 0.9882367733797838,
+      "timestamp": 1759025107.511911
+    },
+    {
+      "agent_id": "transcendent_agent_3_existential",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([-0.0035,  0.2919,  0.5796,  0.5654,  0.6198,  1.5755, -0.0086, -1.0774,...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.906)]",
+      "transcendence_score": 0.9064808466645967,
+      "timestamp": 1759025107.517688
+    },
+    {
+      "agent_id": "transcendent_agent_1_analytical",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([ 0.1286,  0.1308, -0.0938,  0.1877,  0.8945,  0.2656, -0.9572, -1.0073,...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.915)]",
+      "transcendence_score": 0.91528340837098,
+      "timestamp": 1759025107.523392
+    },
+    {
+      "agent_id": "transcendent_agent_6_mystical",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([ 1.0887e+00,  9.7013e-01, -1.9402e-01, -6.4877e-02, -5.6947e-01,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.967)]",
+      "transcendence_score": 0.9668765008535275,
+      "timestamp": 1759025107.5297422
+    },
+    {
+      "agent_id": "transcendent_agent_5_scientific",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([-6.9868e-01,  9.0447e-01, -7.7267e-01, -1.2559e-01, -1.7610e+00,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.922)]",
+      "transcendence_score": 0.9223633026191466,
+      "timestamp": 1759025107.5355747
+    },
+    {
+      "agent_id": "transcendent_agent_10_holistic",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([-0.7866,  0.1200,  0.0686,  0.1641, -0.7957, -1.1891,  0.1114,  0.1880,...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.914)]",
+      "transcendence_score": 0.9136680965187497,
+      "timestamp": 1759025107.5420442
+    },
+    {
+      "agent_id": "transcendent_agent_7_skeptical",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([-0.7279,  1.1675, -0.3860, -0.0548, -0.1649, -0.2727,  0.4639, -1.1676,...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.904)]",
+      "transcendence_score": 0.9042710156083521,
+      "timestamp": 1759025107.5491183
+    },
+    {
+      "agent_id": "transcendent_agent_8_idealistic",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([ 1.7945e+00, -1.9769e+00,  5.6801e-01,  3.6881e-01, -7.3921e-01,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.981)]",
+      "transcendence_score": 0.9807806929787151,
+      "timestamp": 1759025107.5550761
+    },
+    {
+      "agent_id": "transcendent_agent_9_nihilistic",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([-1.8379e-01,  4.5610e-01, -3.8983e-01, -6.7203e-01,  3.4147e-01,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.940)]",
+      "transcendence_score": 0.9400828525529371,
+      "timestamp": 1759025107.56177
+    },
+    {
+      "agent_id": "transcendent_agent_2_transcendental",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([ 2.2927e-01,  6.6180e-01,  1.1224e+00, -2.3526e-01,  5.6588e-02,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.911)]",
+      "transcendence_score": 0.9114574977792463,
+      "timestamp": 1759025107.5687695
+    },
+    {
+      "agent_id": "transcendent_agent_4_pragmatic",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([-5.9786e-01,  1.7456e-01, -6.1860e-01,  8.2435e-01,  3.4801e-01,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.987)]",
+      "transcendence_score": 0.9872196600180755,
+      "timestamp": 1759025107.5761342
+    },
+    {
+      "agent_id": "transcendent_agent_3_existential",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([-1.2850e-01, -2.0393e-01, -1.2645e+00, -1.3438e+00, -1.2251e+00,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.969)]",
+      "transcendence_score": 0.9693545910015575,
+      "timestamp": 1759025107.5823665
+    },
+    {
+      "agent_id": "transcendent_agent_1_analytical",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([-3.5752e-01, -6.4563e-01, -1.4425e+00, -4.0761e-01,  1.3681e-01,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.901)]",
+      "transcendence_score": 0.9009211749505879,
+      "timestamp": 1759025107.588758
+    },
+    {
+      "agent_id": "transcendent_agent_6_mystical",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([-2.6827e+00, -1.0579e+00,  3.8738e-01, -1.1407e+00,  8.9656e-01,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.956)]",
+      "transcendence_score": 0.9562306738264121,
+      "timestamp": 1759025107.5960383
+    },
+    {
+      "agent_id": "transcendent_agent_5_scientific",
+      "protocol": "transcendent",
+      "raw_content": "{'semantic_vectors': tensor([-1.6556e+00, -1.8775e+00, -5.0358e-01, -1.2610e+00, -7.5083e-01,\n      ...",
+      "english_translation": "[TRANSCENDENT COMMUNICATION: profound transcendent insight in entangled multiplicity with harmonic vibration (transcendence: 0.942)]",
+      "transcendence_score": 0.9424937735496225,
+      "timestamp": 1759025107.6024678
+    }
+  ],
+  "timestamp": 1759025107.6095421
+}
